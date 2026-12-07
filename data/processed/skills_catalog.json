@@ -1,5 +1,6 @@
 [
   {
+    "skill_id": 0,
     "id": "tasks/3d-scan-calc/environment/skills/mesh-analysis/SKILL.md",
     "task": "3d-scan-calc",
     "name": "mesh-analysis",
@@ -8,6 +9,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 1,
     "id": "tasks/ada-bathroom-plan-repair/environment/skills/ada-plan-view-accessibility/SKILL.md",
     "task": "ada-bathroom-plan-repair",
     "name": "ada-plan-view-accessibility",
@@ -16,6 +18,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 2,
     "id": "tasks/ada-bathroom-plan-repair/environment/skills/architectural-dxf-extraction/SKILL.md",
     "task": "ada-bathroom-plan-repair",
     "name": "architectural-dxf-extraction",
@@ -24,6 +27,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 3,
     "id": "tasks/ada-bathroom-plan-repair/environment/skills/geometric-layout-repair/SKILL.md",
     "task": "ada-bathroom-plan-repair",
     "name": "geometric-layout-repair",
@@ -32,6 +36,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 4,
     "id": "tasks/adaptive-cruise-control/environment/skills/csv-processing/SKILL.md",
     "task": "adaptive-cruise-control",
     "name": "csv-processing",
@@ -40,6 +45,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 5,
     "id": "tasks/adaptive-cruise-control/environment/skills/pid-controller/SKILL.md",
     "task": "adaptive-cruise-control",
     "name": "pid-controller",
@@ -48,6 +54,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 6,
     "id": "tasks/adaptive-cruise-control/environment/skills/simulation-metrics/SKILL.md",
     "task": "adaptive-cruise-control",
     "name": "simulation-metrics",
@@ -56,6 +63,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 7,
     "id": "tasks/adaptive-cruise-control/environment/skills/vehicle-dynamics/SKILL.md",
     "task": "adaptive-cruise-control",
     "name": "vehicle-dynamics",
@@ -64,6 +72,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 8,
     "id": "tasks/adaptive-cruise-control/environment/skills/yaml-config/SKILL.md",
     "task": "adaptive-cruise-control",
     "name": "yaml-config",
@@ -72,6 +81,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 9,
     "id": "tasks/azure-bgp-oscillation-route-leak/environment/skills/azure-bgp/SKILL.md",
     "task": "azure-bgp-oscillation-route-leak",
     "name": "azure-bgp",
@@ -80,6 +90,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 10,
     "id": "tasks/bike-rebalance/environment/skills/geospatial-routing-data/SKILL.md",
     "task": "bike-rebalance",
     "name": "geospatial-routing-data",
@@ -88,6 +99,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 11,
     "id": "tasks/bike-rebalance/environment/skills/logistics-rules-to-optimization/SKILL.md",
     "task": "bike-rebalance",
     "name": "logistics-rules-to-optimization",
@@ -96,6 +108,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 12,
     "id": "tasks/bike-rebalance/environment/skills/routing-subtour-elimination/SKILL.md",
     "task": "bike-rebalance",
     "name": "routing-subtour-elimination",
@@ -104,6 +117,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 13,
     "id": "tasks/bike-rebalance/environment/skills/scip-opt/SKILL.md",
     "task": "bike-rebalance",
     "name": "scip-opt",
@@ -112,6 +126,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 14,
     "id": "tasks/citation-check/environment/skills/citation-management/SKILL.md",
     "task": "citation-check",
     "name": "citation-management",
@@ -120,6 +135,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 15,
     "id": "tasks/civ6-adjacency-optimizer/environment/skills/civ6lib/SKILL.md",
     "task": "civ6-adjacency-optimizer",
     "name": "civ6lib",
@@ -128,6 +144,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 16,
     "id": "tasks/civ6-adjacency-optimizer/environment/skills/hex-grid-spatial/SKILL.md",
     "task": "civ6-adjacency-optimizer",
     "name": "hex-grid-spatial",
@@ -136,6 +153,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 17,
     "id": "tasks/civ6-adjacency-optimizer/environment/skills/map-optimization-strategy/SKILL.md",
     "task": "civ6-adjacency-optimizer",
     "name": "map-optimization-strategy",
@@ -144,6 +162,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 18,
     "id": "tasks/civ6-adjacency-optimizer/environment/skills/sqlite-map-parser/SKILL.md",
     "task": "civ6-adjacency-optimizer",
     "name": "sqlite-map-parser",
@@ -152,6 +171,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 19,
     "id": "tasks/court-form-filling/environment/skills/pdf/SKILL.md",
     "task": "court-form-filling",
     "name": "pdf",
@@ -160,6 +180,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 20,
     "id": "tasks/crystallographic-wyckoff-position-analysis/environment/skills/pymatgen/SKILL.md",
     "task": "crystallographic-wyckoff-position-analysis",
     "name": "pymatgen",
@@ -168,6 +189,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 21,
     "id": "tasks/crystallographic-wyckoff-position-analysis/environment/skills/sympy/SKILL.md",
     "task": "crystallographic-wyckoff-position-analysis",
     "name": "sympy",
@@ -176,6 +198,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 22,
     "id": "tasks/dapt-intrusion-detection/environment/skills/pcap-analysis/SKILL.md",
     "task": "dapt-intrusion-detection",
     "name": "pcap-analysis",
@@ -184,6 +207,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 23,
     "id": "tasks/dapt-intrusion-detection/environment/skills/threat-detection/SKILL.md",
     "task": "dapt-intrusion-detection",
     "name": "threat-detection",
@@ -192,6 +216,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 24,
     "id": "tasks/data-to-d3/environment/skills/d3-visualization/SKILL.md",
     "task": "data-to-d3",
     "name": "d3-visualization",
@@ -200,6 +225,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 25,
     "id": "tasks/debug-trl-grpo/environment/skills/grpo/SKILL.md",
     "task": "debug-trl-grpo",
     "name": "grpo",
@@ -208,6 +234,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 26,
     "id": "tasks/debug-trl-grpo/environment/skills/rl-post-training/SKILL.md",
     "task": "debug-trl-grpo",
     "name": "rl-post-training",
@@ -216,6 +243,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 27,
     "id": "tasks/debug-trl-grpo/environment/skills/trl/SKILL.md",
     "task": "debug-trl-grpo",
     "name": "trl",
@@ -224,6 +252,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 28,
     "id": "tasks/dialogue-parser/environment/skills/dialogue-graph/SKILL.md",
     "task": "dialogue-parser",
     "name": "dialogue-graph",
@@ -232,6 +261,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 29,
     "id": "tasks/drone-planning-control/environment/skills/attitude-controller-planner/SKILL.md",
     "task": "drone-planning-control",
     "name": "attitude-controller-planner",
@@ -240,6 +270,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 30,
     "id": "tasks/drone-planning-control/environment/skills/flight-plan-parser/SKILL.md",
     "task": "drone-planning-control",
     "name": "flight-plan-parser",
@@ -248,6 +279,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 31,
     "id": "tasks/drone-planning-control/environment/skills/motor-model-dynamics/SKILL.md",
     "task": "drone-planning-control",
     "name": "motor-model-dynamics",
@@ -256,6 +288,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 32,
     "id": "tasks/drone-planning-control/environment/skills/plot-quadrotor/SKILL.md",
     "task": "drone-planning-control",
     "name": "plot-quadrotor",
@@ -264,6 +297,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 33,
     "id": "tasks/drone-planning-control/environment/skills/position-controller-trajectory-planner/SKILL.md",
     "task": "drone-planning-control",
     "name": "position-controller-trajectory-planner",
@@ -272,6 +306,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 34,
     "id": "tasks/drone-planning-control/environment/skills/stepinfo-3d/SKILL.md",
     "task": "drone-planning-control",
     "name": "stepinfo-3d",
@@ -280,6 +315,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 35,
     "id": "tasks/dynamic-object-aware-egomotion/environment/skills/dyn-object-masks/SKILL.md",
     "task": "dynamic-object-aware-egomotion",
     "name": "dyn-object-masks",
@@ -288,6 +324,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 36,
     "id": "tasks/dynamic-object-aware-egomotion/environment/skills/egomotion-estimation/SKILL.md",
     "task": "dynamic-object-aware-egomotion",
     "name": "egomotion-estimation",
@@ -296,6 +333,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 37,
     "id": "tasks/dynamic-object-aware-egomotion/environment/skills/output-validation/SKILL.md",
     "task": "dynamic-object-aware-egomotion",
     "name": "output-validation",
@@ -304,6 +342,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 38,
     "id": "tasks/dynamic-object-aware-egomotion/environment/skills/sampling-and-indexing/SKILL.md",
     "task": "dynamic-object-aware-egomotion",
     "name": "sampling-and-indexing",
@@ -312,6 +351,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 39,
     "id": "tasks/earthquake-phase-association/environment/skills/gamma-phase-associator/SKILL.md",
     "task": "earthquake-phase-association",
     "name": "gamma-phase-associator",
@@ -320,6 +360,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 40,
     "id": "tasks/earthquake-phase-association/environment/skills/obspy-data-api/SKILL.md",
     "task": "earthquake-phase-association",
     "name": "obspy-data-api",
@@ -328,6 +369,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 41,
     "id": "tasks/earthquake-phase-association/environment/skills/seisbench-model-api/SKILL.md",
     "task": "earthquake-phase-association",
     "name": "seisbench-model-api",
@@ -336,6 +378,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 42,
     "id": "tasks/earthquake-phase-association/environment/skills/seismic-picker-selection/SKILL.md",
     "task": "earthquake-phase-association",
     "name": "seismic-picker-selection",
@@ -344,6 +387,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 43,
     "id": "tasks/earthquake-plate-calculation/environment/skills/geospatial-analysis/SKILL.md",
     "task": "earthquake-plate-calculation",
     "name": "geospatial-analysis",
@@ -352,6 +396,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 44,
     "id": "tasks/econ-detrending-correlation/environment/skills/timeseries-detrending/SKILL.md",
     "task": "econ-detrending-correlation",
     "name": "timeseries-detrending",
@@ -360,6 +405,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 45,
     "id": "tasks/edit-pdf/environment/skills/pdf-editing/SKILL.md",
     "task": "edit-pdf",
     "name": "pdf-editing",
@@ -368,6 +414,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 46,
     "id": "tasks/edit-pdf/environment/skills/text-parser/SKILL.md",
     "task": "edit-pdf",
     "name": "text-parser",
@@ -376,6 +423,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 47,
     "id": "tasks/energy-ac-optimal-power-flow/environment/skills/ac-branch-pi-model/SKILL.md",
     "task": "energy-ac-optimal-power-flow",
     "name": "ac-branch-pi-model",
@@ -384,6 +432,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 48,
     "id": "tasks/energy-ac-optimal-power-flow/environment/skills/casadi-ipopt-nlp/SKILL.md",
     "task": "energy-ac-optimal-power-flow",
     "name": "casadi-ipopt-nlp",
@@ -392,6 +441,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 49,
     "id": "tasks/energy-ac-optimal-power-flow/environment/skills/power-flow-data/SKILL.md",
     "task": "energy-ac-optimal-power-flow",
     "name": "power-flow-data",
@@ -400,6 +450,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 50,
     "id": "tasks/energy-market-pricing/environment/skills/dc-power-flow/SKILL.md",
     "task": "energy-market-pricing",
     "name": "dc-power-flow",
@@ -408,6 +459,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 51,
     "id": "tasks/energy-market-pricing/environment/skills/economic-dispatch/SKILL.md",
     "task": "energy-market-pricing",
     "name": "economic-dispatch",
@@ -416,6 +468,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 52,
     "id": "tasks/energy-market-pricing/environment/skills/locational-marginal-prices/SKILL.md",
     "task": "energy-market-pricing",
     "name": "locational-marginal-prices",
@@ -424,6 +477,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 53,
     "id": "tasks/energy-market-pricing/environment/skills/power-flow-data/SKILL.md",
     "task": "energy-market-pricing",
     "name": "power-flow-data",
@@ -432,6 +486,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 54,
     "id": "tasks/energy-unit-commitment/environment/skills/milp-solver-workflow/SKILL.md",
     "task": "energy-unit-commitment",
     "name": "milp-solver-workflow",
@@ -440,6 +495,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 55,
     "id": "tasks/energy-unit-commitment/environment/skills/unit-commitment-data-modeling/SKILL.md",
     "task": "energy-unit-commitment",
     "name": "unit-commitment-data-modeling",
@@ -448,6 +504,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 56,
     "id": "tasks/energy-unit-commitment/environment/skills/unit-commitment-operating-rules/SKILL.md",
     "task": "energy-unit-commitment",
     "name": "unit-commitment-operating-rules",
@@ -456,6 +513,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 57,
     "id": "tasks/enterprise-information-search/environment/skills/enterprise-artifact-search/SKILL.md",
     "task": "enterprise-information-search",
     "name": "enterprise-artifact-search",
@@ -464,6 +522,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 58,
     "id": "tasks/exam-block-sequencing/environment/skills/mip-solver-and-solution-audit/SKILL.md",
     "task": "exam-block-sequencing",
     "name": "mip-solver-and-solution-audit",
@@ -472,6 +531,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 59,
     "id": "tasks/exam-block-sequencing/environment/skills/ordered-window-sequencing-mip/SKILL.md",
     "task": "exam-block-sequencing",
     "name": "ordered-window-sequencing-mip",
@@ -480,6 +540,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 60,
     "id": "tasks/exceltable-in-ppt/environment/skills/pptx/SKILL.md",
     "task": "exceltable-in-ppt",
     "name": "pptx",
@@ -488,6 +549,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 61,
     "id": "tasks/exceltable-in-ppt/environment/skills/xlsx/SKILL.md",
     "task": "exceltable-in-ppt",
     "name": "xlsx",
@@ -496,6 +558,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 62,
     "id": "tasks/exoplanet-detection-period/environment/skills/box-least-squares/SKILL.md",
     "task": "exoplanet-detection-period",
     "name": "box-least-squares",
@@ -504,6 +567,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 63,
     "id": "tasks/exoplanet-detection-period/environment/skills/exoplanet-workflows/SKILL.md",
     "task": "exoplanet-detection-period",
     "name": "exoplanet-workflows",
@@ -512,6 +576,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 64,
     "id": "tasks/exoplanet-detection-period/environment/skills/light-curve-preprocessing/SKILL.md",
     "task": "exoplanet-detection-period",
     "name": "light-curve-preprocessing",
@@ -520,6 +585,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 65,
     "id": "tasks/exoplanet-detection-period/environment/skills/lomb-scargle-periodogram/SKILL.md",
     "task": "exoplanet-detection-period",
     "name": "lomb-scargle-periodogram",
@@ -528,6 +594,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 66,
     "id": "tasks/exoplanet-detection-period/environment/skills/transit-least-squares/SKILL.md",
     "task": "exoplanet-detection-period",
     "name": "transit-least-squares",
@@ -536,6 +603,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 67,
     "id": "tasks/financial-modeling-qa/environment/skills/pdf/SKILL.md",
     "task": "financial-modeling-qa",
     "name": "pdf",
@@ -544,6 +612,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 68,
     "id": "tasks/financial-modeling-qa/environment/skills/xlsx/SKILL.md",
     "task": "financial-modeling-qa",
     "name": "xlsx",
@@ -552,6 +621,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 69,
     "id": "tasks/fix-build-agentops/environment/skills/analyze-ci/SKILL.md",
     "task": "fix-build-agentops",
     "name": "analyze-ci",
@@ -560,6 +630,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 70,
     "id": "tasks/fix-build-agentops/environment/skills/temporal-python-testing/SKILL.md",
     "task": "fix-build-agentops",
     "name": "temporal-python-testing",
@@ -568,6 +639,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 71,
     "id": "tasks/fix-build-agentops/environment/skills/testing-python/SKILL.md",
     "task": "fix-build-agentops",
     "name": "testing-python",
@@ -576,6 +648,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 72,
     "id": "tasks/fix-build-agentops/environment/skills/uv-package-manager/SKILL.md",
     "task": "fix-build-agentops",
     "name": "uv-package-manager",
@@ -584,6 +657,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 73,
     "id": "tasks/fix-build-google-auto/environment/skills/maven-build-lifecycle/SKILL.md",
     "task": "fix-build-google-auto",
     "name": "maven-build-lifecycle",
@@ -592,6 +666,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 74,
     "id": "tasks/fix-build-google-auto/environment/skills/maven-dependency-management/SKILL.md",
     "task": "fix-build-google-auto",
     "name": "maven-dependency-management",
@@ -600,6 +675,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 75,
     "id": "tasks/fix-build-google-auto/environment/skills/maven-plugin-configuration/SKILL.md",
     "task": "fix-build-google-auto",
     "name": "maven-plugin-configuration",
@@ -608,6 +684,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 76,
     "id": "tasks/fix-druid-loophole-cve/environment/skills/jackson-security/SKILL.md",
     "task": "fix-druid-loophole-cve",
     "name": "jackson-security",
@@ -616,6 +693,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 77,
     "id": "tasks/fix-druid-loophole-cve/environment/skills/senior-java/SKILL.md",
     "task": "fix-druid-loophole-cve",
     "name": "senior-java",
@@ -624,6 +702,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 78,
     "id": "tasks/fix-erlang-ssh-cve/environment/skills/erlang-concurrency/SKILL.md",
     "task": "fix-erlang-ssh-cve",
     "name": "erlang-concurrency",
@@ -632,6 +711,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 79,
     "id": "tasks/fix-erlang-ssh-cve/environment/skills/erlang-distribution/SKILL.md",
     "task": "fix-erlang-ssh-cve",
     "name": "erlang-distribution",
@@ -640,6 +720,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 80,
     "id": "tasks/fix-erlang-ssh-cve/environment/skills/erlang-otp-behaviors/SKILL.md",
     "task": "fix-erlang-ssh-cve",
     "name": "erlang-otp-behaviors",
@@ -648,6 +729,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 81,
     "id": "tasks/fix-erlang-ssh-cve/environment/skills/find-bugs/SKILL.md",
     "task": "fix-erlang-ssh-cve",
     "name": "find-bugs",
@@ -656,6 +738,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 82,
     "id": "tasks/fix-erlang-ssh-cve/environment/skills/senior-security/SKILL.md",
     "task": "fix-erlang-ssh-cve",
     "name": "senior-security",
@@ -664,6 +747,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 83,
     "id": "tasks/fix-erlang-ssh-cve/environment/skills/ssh-penetration-testing/SKILL.md",
     "task": "fix-erlang-ssh-cve",
     "name": "ssh-penetration-testing",
@@ -672,6 +756,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 84,
     "id": "tasks/fix-visual-stability/environment/skills/browser-testing/SKILL.md",
     "task": "fix-visual-stability",
     "name": "browser-testing",
@@ -680,6 +765,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 85,
     "id": "tasks/fix-visual-stability/environment/skills/react-best-practices/SKILL.md",
     "task": "fix-visual-stability",
     "name": "react-best-practices",
@@ -688,6 +774,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 86,
     "id": "tasks/fix-visual-stability/environment/skills/web-interface-guidelines/SKILL.md",
     "task": "fix-visual-stability",
     "name": "web-interface-guidelines",
@@ -696,6 +783,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 87,
     "id": "tasks/flink-query/environment/skills/pdf/SKILL.md",
     "task": "flink-query",
     "name": "pdf",
@@ -704,6 +792,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 88,
     "id": "tasks/flink-query/environment/skills/senior-data-engineer/SKILL.md",
     "task": "flink-query",
     "name": "senior-data-engineer",
@@ -712,6 +801,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 89,
     "id": "tasks/flood-risk-analysis/environment/skills/flood-detection/SKILL.md",
     "task": "flood-risk-analysis",
     "name": "flood-detection",
@@ -720,6 +810,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 90,
     "id": "tasks/flood-risk-analysis/environment/skills/nws-flood-thresholds/SKILL.md",
     "task": "flood-risk-analysis",
     "name": "nws-flood-thresholds",
@@ -728,6 +819,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 91,
     "id": "tasks/flood-risk-analysis/environment/skills/usgs-data-download/SKILL.md",
     "task": "flood-risk-analysis",
     "name": "usgs-data-download",
@@ -736,6 +828,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 92,
     "id": "tasks/glm-lake-mendota/environment/skills/glm-basics/SKILL.md",
     "task": "glm-lake-mendota",
     "name": "glm-basics",
@@ -744,6 +837,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 93,
     "id": "tasks/glm-lake-mendota/environment/skills/glm-calibration/SKILL.md",
     "task": "glm-lake-mendota",
     "name": "glm-calibration",
@@ -752,6 +846,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 94,
     "id": "tasks/glm-lake-mendota/environment/skills/glm-output/SKILL.md",
     "task": "glm-lake-mendota",
     "name": "glm-output",
@@ -760,6 +855,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 95,
     "id": "tasks/gravitational-wave-detection/environment/skills/conditioning/SKILL.md",
     "task": "gravitational-wave-detection",
     "name": "conditioning",
@@ -768,6 +864,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 96,
     "id": "tasks/gravitational-wave-detection/environment/skills/matched-filtering/SKILL.md",
     "task": "gravitational-wave-detection",
     "name": "matched-filtering",
@@ -776,6 +873,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 97,
     "id": "tasks/grid-dispatch-operator/environment/skills/dc-power-flow/SKILL.md",
     "task": "grid-dispatch-operator",
     "name": "dc-power-flow",
@@ -784,6 +882,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 98,
     "id": "tasks/grid-dispatch-operator/environment/skills/economic-dispatch/SKILL.md",
     "task": "grid-dispatch-operator",
     "name": "economic-dispatch",
@@ -792,6 +891,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 99,
     "id": "tasks/grid-dispatch-operator/environment/skills/power-flow-data/SKILL.md",
     "task": "grid-dispatch-operator",
     "name": "power-flow-data",
@@ -800,6 +900,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 100,
     "id": "tasks/hvac-control/environment/skills/excitation-signal-design/SKILL.md",
     "task": "hvac-control",
     "name": "excitation-signal-design",
@@ -808,6 +909,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 101,
     "id": "tasks/hvac-control/environment/skills/first-order-model-fitting/SKILL.md",
     "task": "hvac-control",
     "name": "first-order-model-fitting",
@@ -816,6 +918,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 102,
     "id": "tasks/hvac-control/environment/skills/imc-tuning-rules/SKILL.md",
     "task": "hvac-control",
     "name": "imc-tuning-rules",
@@ -824,6 +927,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 103,
     "id": "tasks/hvac-control/environment/skills/safety-interlocks/SKILL.md",
     "task": "hvac-control",
     "name": "safety-interlocks",
@@ -832,6 +936,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 104,
     "id": "tasks/hvac-control/environment/skills/scipy-curve-fit/SKILL.md",
     "task": "hvac-control",
     "name": "scipy-curve-fit",
@@ -840,6 +945,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 105,
     "id": "tasks/invoice-fraud-detection/environment/skills/fuzzy-match/SKILL.md",
     "task": "invoice-fraud-detection",
     "name": "fuzzy-match",
@@ -848,6 +954,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 106,
     "id": "tasks/invoice-fraud-detection/environment/skills/pdf/SKILL.md",
     "task": "invoice-fraud-detection",
     "name": "pdf",
@@ -856,6 +963,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 107,
     "id": "tasks/invoice-fraud-detection/environment/skills/xlsx/SKILL.md",
     "task": "invoice-fraud-detection",
     "name": "xlsx",
@@ -864,6 +972,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 108,
     "id": "tasks/jax-computing-basics/environment/skills/jax-skills/SKILL.md",
     "task": "jax-computing-basics",
     "name": "jax-skills",
@@ -872,6 +981,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 109,
     "id": "tasks/jpg-ocr-stat/environment/skills/image-ocr/SKILL.md",
     "task": "jpg-ocr-stat",
     "name": "image-ocr",
@@ -880,6 +990,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 110,
     "id": "tasks/jpg-ocr-stat/environment/skills/openai-vision/SKILL.md",
     "task": "jpg-ocr-stat",
     "name": "openai-vision",
@@ -888,6 +999,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 111,
     "id": "tasks/jpg-ocr-stat/environment/skills/pdf/SKILL.md",
     "task": "jpg-ocr-stat",
     "name": "pdf",
@@ -896,6 +1008,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 112,
     "id": "tasks/jpg-ocr-stat/environment/skills/video-frame-extraction/SKILL.md",
     "task": "jpg-ocr-stat",
     "name": "video-frame-extraction",
@@ -904,6 +1017,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 113,
     "id": "tasks/jpg-ocr-stat/environment/skills/xlsx/SKILL.md",
     "task": "jpg-ocr-stat",
     "name": "xlsx",
@@ -912,6 +1026,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 114,
     "id": "tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization/SKILL.md",
     "task": "lab-unit-harmonization",
     "name": "lab-unit-harmonization",
@@ -920,6 +1035,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 115,
     "id": "tasks/lake-warming-attribution/environment/skills/contribution-analysis/SKILL.md",
     "task": "lake-warming-attribution",
     "name": "contribution-analysis",
@@ -928,6 +1044,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 116,
     "id": "tasks/lake-warming-attribution/environment/skills/meteorology-driver-classification/SKILL.md",
     "task": "lake-warming-attribution",
     "name": "meteorology-driver-classification",
@@ -936,6 +1053,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 117,
     "id": "tasks/lake-warming-attribution/environment/skills/pca-decomposition/SKILL.md",
     "task": "lake-warming-attribution",
     "name": "pca-decomposition",
@@ -944,6 +1062,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 118,
     "id": "tasks/lake-warming-attribution/environment/skills/trend-analysis/SKILL.md",
     "task": "lake-warming-attribution",
     "name": "trend-analysis",
@@ -952,6 +1071,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 119,
     "id": "tasks/latex-formula-extraction/environment/skills/marker/SKILL.md",
     "task": "latex-formula-extraction",
     "name": "marker",
@@ -960,6 +1080,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 120,
     "id": "tasks/latex-formula-extraction/environment/skills/pdf/SKILL.md",
     "task": "latex-formula-extraction",
     "name": "pdf",
@@ -968,6 +1089,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 121,
     "id": "tasks/lean4-proof/environment/skills/lean4-memories/SKILL.md",
     "task": "lean4-proof",
     "name": "lean4-memories",
@@ -976,6 +1098,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 122,
     "id": "tasks/lean4-proof/environment/skills/lean4-theorem-proving/SKILL.md",
     "task": "lean4-proof",
     "name": "lean4-theorem-proving",
@@ -984,6 +1107,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 123,
     "id": "tasks/llm-prefix-cache-replay/environment/skills/cache-policy-comparison/SKILL.md",
     "task": "llm-prefix-cache-replay",
     "name": "cache-policy-comparison",
@@ -992,6 +1116,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 124,
     "id": "tasks/llm-prefix-cache-replay/environment/skills/prefix-cache-replay/SKILL.md",
     "task": "llm-prefix-cache-replay",
     "name": "prefix-cache-replay",
@@ -1000,6 +1125,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 125,
     "id": "tasks/manufacturing-codebook-normalization/environment/skills/manufacturing-failure-reason-codebook-normalization/SKILL.md",
     "task": "manufacturing-codebook-normalization",
     "name": "manufacturing-failure-reason-codebook-normalization",
@@ -1008,6 +1134,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 126,
     "id": "tasks/manufacturing-equipment-maintenance/environment/skills/reflow-machine-maintenance-guidance/SKILL.md",
     "task": "manufacturing-equipment-maintenance",
     "name": "reflow-machine-maintenance-guidance",
@@ -1016,6 +1143,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 127,
     "id": "tasks/manufacturing-equipment-maintenance/environment/skills/reflow-profile-compliance-toolkit/SKILL.md",
     "task": "manufacturing-equipment-maintenance",
     "name": "reflow-profile-compliance-toolkit",
@@ -1024,6 +1152,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 128,
     "id": "tasks/manufacturing-fjsp-optimization/environment/skills/fjsp-baseline-repair-with-downtime-and-policy/SKILL.md",
     "task": "manufacturing-fjsp-optimization",
     "name": "fjsp-baseline-repair-with-downtime-and-policy",
@@ -1032,6 +1161,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 129,
     "id": "tasks/mario-coin-counting/environment/skills/ffmpeg-keyframe-extraction/SKILL.md",
     "task": "mario-coin-counting",
     "name": "ffmpeg-keyframe-extraction",
@@ -1040,6 +1170,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 130,
     "id": "tasks/mario-coin-counting/environment/skills/image-editing/SKILL.md",
     "task": "mario-coin-counting",
     "name": "image-editing",
@@ -1048,6 +1179,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 131,
     "id": "tasks/mario-coin-counting/environment/skills/object-counter/SKILL.md",
     "task": "mario-coin-counting",
     "name": "object-counter",
@@ -1056,6 +1188,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 132,
     "id": "tasks/mars-clouds-clustering/environment/skills/custom-distance-metrics/SKILL.md",
     "task": "mars-clouds-clustering",
     "name": "custom-distance-metrics",
@@ -1064,6 +1197,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 133,
     "id": "tasks/mars-clouds-clustering/environment/skills/parallel-processing/SKILL.md",
     "task": "mars-clouds-clustering",
     "name": "parallel-processing",
@@ -1072,6 +1206,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 134,
     "id": "tasks/mars-clouds-clustering/environment/skills/pareto-optimization/SKILL.md",
     "task": "mars-clouds-clustering",
     "name": "pareto-optimization",
@@ -1080,6 +1215,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 135,
     "id": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-audio-processing/SKILL.md",
     "task": "multilingual-video-dubbing",
     "name": "ffmpeg-audio-processing",
@@ -1088,6 +1224,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 136,
     "id": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-format-conversion/SKILL.md",
     "task": "multilingual-video-dubbing",
     "name": "ffmpeg-format-conversion",
@@ -1096,6 +1233,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 137,
     "id": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-media-info/SKILL.md",
     "task": "multilingual-video-dubbing",
     "name": "ffmpeg-media-info",
@@ -1104,6 +1242,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 138,
     "id": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-video-editing/SKILL.md",
     "task": "multilingual-video-dubbing",
     "name": "ffmpeg-video-editing",
@@ -1112,6 +1251,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 139,
     "id": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-video-filters/SKILL.md",
     "task": "multilingual-video-dubbing",
     "name": "ffmpeg-video-filters",
@@ -1120,6 +1260,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 140,
     "id": "tasks/multilingual-video-dubbing/environment/skills/text-to-speech/SKILL.md",
     "task": "multilingual-video-dubbing",
     "name": "text-to-speech",
@@ -1128,6 +1269,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 141,
     "id": "tasks/offer-letter-generator/environment/skills/docx/SKILL.md",
     "task": "offer-letter-generator",
     "name": "docx",
@@ -1136,6 +1278,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 142,
     "id": "tasks/organize-messy-files/environment/skills/docx/SKILL.md",
     "task": "organize-messy-files",
     "name": "docx",
@@ -1144,6 +1287,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 143,
     "id": "tasks/organize-messy-files/environment/skills/file-organizer/SKILL.md",
     "task": "organize-messy-files",
     "name": "file-organizer",
@@ -1152,6 +1296,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 144,
     "id": "tasks/organize-messy-files/environment/skills/pdf/SKILL.md",
     "task": "organize-messy-files",
     "name": "pdf",
@@ -1160,6 +1305,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 145,
     "id": "tasks/organize-messy-files/environment/skills/planning-with-files/SKILL.md",
     "task": "organize-messy-files",
     "name": "planning-with-files",
@@ -1168,6 +1314,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 146,
     "id": "tasks/organize-messy-files/environment/skills/pptx/SKILL.md",
     "task": "organize-messy-files",
     "name": "pptx",
@@ -1176,6 +1323,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 147,
     "id": "tasks/paper-anonymizer/environment/skills/academic-pdf-redaction/SKILL.md",
     "task": "paper-anonymizer",
     "name": "academic-pdf-redaction",
@@ -1184,6 +1332,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 148,
     "id": "tasks/paper-anonymizer/environment/skills/pdf/SKILL.md",
     "task": "paper-anonymizer",
     "name": "pdf",
@@ -1192,6 +1341,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 149,
     "id": "tasks/parallel-tfidf-search/environment/skills/memory-optimization/SKILL.md",
     "task": "parallel-tfidf-search",
     "name": "memory-optimization",
@@ -1200,6 +1350,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 150,
     "id": "tasks/parallel-tfidf-search/environment/skills/python-parallelization/SKILL.md",
     "task": "parallel-tfidf-search",
     "name": "python-parallelization",
@@ -1208,6 +1359,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 151,
     "id": "tasks/parallel-tfidf-search/environment/skills/workload-balancing/SKILL.md",
     "task": "parallel-tfidf-search",
     "name": "workload-balancing",
@@ -1216,6 +1368,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 152,
     "id": "tasks/paratransit-routing/environment/skills/ortools-pickup-delivery-routing/SKILL.md",
     "task": "paratransit-routing",
     "name": "ortools-pickup-delivery-routing",
@@ -1224,6 +1377,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 153,
     "id": "tasks/paratransit-routing/environment/skills/ortools-routing-modeling/SKILL.md",
     "task": "paratransit-routing",
     "name": "ortools-routing-modeling",
@@ -1232,6 +1386,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 154,
     "id": "tasks/pddl-airport-planning/environment/skills/pddl-skills/SKILL.md",
     "task": "pddl-airport-planning",
     "name": "pddl-skills",
@@ -1240,6 +1395,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 155,
     "id": "tasks/pddl-tpp-planning/environment/skills/pddl-skills/SKILL.md",
     "task": "pddl-tpp-planning",
     "name": "pddl-skills",
@@ -1248,6 +1404,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 156,
     "id": "tasks/pdf-excel-diff/environment/skills/pdf/SKILL.md",
     "task": "pdf-excel-diff",
     "name": "pdf",
@@ -1256,6 +1413,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 157,
     "id": "tasks/pdf-excel-diff/environment/skills/xlsx/SKILL.md",
     "task": "pdf-excel-diff",
     "name": "xlsx",
@@ -1264,6 +1422,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 158,
     "id": "tasks/powerlifting-coef-calc/environment/skills/powerlifting/SKILL.md",
     "task": "powerlifting-coef-calc",
     "name": "powerlifting",
@@ -1272,6 +1431,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 159,
     "id": "tasks/powerlifting-coef-calc/environment/skills/senior-data-scientist/SKILL.md",
     "task": "powerlifting-coef-calc",
     "name": "senior-data-scientist",
@@ -1280,6 +1440,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 160,
     "id": "tasks/powerlifting-coef-calc/environment/skills/xlsx/SKILL.md",
     "task": "powerlifting-coef-calc",
     "name": "xlsx",
@@ -1288,6 +1449,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 161,
     "id": "tasks/pptx-reference-formatting/environment/skills/pptx/SKILL.md",
     "task": "pptx-reference-formatting",
     "name": "pptx",
@@ -1296,6 +1458,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 162,
     "id": "tasks/protein-expression-analysis/environment/skills/xlsx/SKILL.md",
     "task": "protein-expression-analysis",
     "name": "xlsx",
@@ -1304,6 +1467,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 163,
     "id": "tasks/python-scala-translation/environment/skills/python-scala-collections/SKILL.md",
     "task": "python-scala-translation",
     "name": "python-scala-collections",
@@ -1312,6 +1476,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 164,
     "id": "tasks/python-scala-translation/environment/skills/python-scala-functional/SKILL.md",
     "task": "python-scala-translation",
     "name": "python-scala-functional",
@@ -1320,6 +1485,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 165,
     "id": "tasks/python-scala-translation/environment/skills/python-scala-idioms/SKILL.md",
     "task": "python-scala-translation",
     "name": "python-scala-idioms",
@@ -1328,6 +1494,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 166,
     "id": "tasks/python-scala-translation/environment/skills/python-scala-libraries/SKILL.md",
     "task": "python-scala-translation",
     "name": "python-scala-libraries",
@@ -1336,6 +1503,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 167,
     "id": "tasks/python-scala-translation/environment/skills/python-scala-oop/SKILL.md",
     "task": "python-scala-translation",
     "name": "python-scala-oop",
@@ -1344,6 +1512,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 168,
     "id": "tasks/python-scala-translation/environment/skills/python-scala-syntax-mapping/SKILL.md",
     "task": "python-scala-translation",
     "name": "python-scala-syntax-mapping",
@@ -1352,6 +1521,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 169,
     "id": "tasks/quantum-numerical-simulation/environment/skills/qutip/SKILL.md",
     "task": "quantum-numerical-simulation",
     "name": "qutip",
@@ -1360,6 +1530,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 170,
     "id": "tasks/r2r-mpc-control/environment/skills/finite-horizon-lqr/SKILL.md",
     "task": "r2r-mpc-control",
     "name": "finite-horizon-lqr",
@@ -1368,6 +1539,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 171,
     "id": "tasks/r2r-mpc-control/environment/skills/integral-action-design/SKILL.md",
     "task": "r2r-mpc-control",
     "name": "integral-action-design",
@@ -1376,6 +1548,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 172,
     "id": "tasks/r2r-mpc-control/environment/skills/mpc-horizon-tuning/SKILL.md",
     "task": "r2r-mpc-control",
     "name": "mpc-horizon-tuning",
@@ -1384,6 +1557,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 173,
     "id": "tasks/r2r-mpc-control/environment/skills/state-space-linearization/SKILL.md",
     "task": "r2r-mpc-control",
     "name": "state-space-linearization",
@@ -1392,6 +1566,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 174,
     "id": "tasks/radar-vital-signs/environment/skills/radar-signal-processing/SKILL.md",
     "task": "radar-vital-signs",
     "name": "radar-signal-processing",
@@ -1400,6 +1575,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 175,
     "id": "tasks/radar-vital-signs/environment/skills/radar-vital-signs/SKILL.md",
     "task": "radar-vital-signs",
     "name": "radar-vital-signs",
@@ -1408,6 +1584,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 176,
     "id": "tasks/radar-vital-signs/environment/skills/vital-sign-extraction/SKILL.md",
     "task": "radar-vital-signs",
     "name": "vital-sign-extraction",
@@ -1416,6 +1593,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 177,
     "id": "tasks/react-performance-debugging/environment/skills/browser-testing/SKILL.md",
     "task": "react-performance-debugging",
     "name": "browser-testing",
@@ -1424,6 +1602,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 178,
     "id": "tasks/react-performance-debugging/environment/skills/react-best-practices/SKILL.md",
     "task": "react-performance-debugging",
     "name": "react-best-practices",
@@ -1432,6 +1611,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 179,
     "id": "tasks/reserves-at-risk-calc/environment/skills/xlsx/SKILL.md",
     "task": "reserves-at-risk-calc",
     "name": "xlsx",
@@ -1440,6 +1620,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 180,
     "id": "tasks/sales-pivot-analysis/environment/skills/pdf/SKILL.md",
     "task": "sales-pivot-analysis",
     "name": "pdf",
@@ -1448,6 +1629,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 181,
     "id": "tasks/sales-pivot-analysis/environment/skills/xlsx/SKILL.md",
     "task": "sales-pivot-analysis",
     "name": "xlsx",
@@ -1456,6 +1638,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 182,
     "id": "tasks/sec-financial-report/environment/skills/13f-analyzer/SKILL.md",
     "task": "sec-financial-report",
     "name": "13f-analyzer",
@@ -1464,6 +1647,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 183,
     "id": "tasks/sec-financial-report/environment/skills/fuzzy-name-search/SKILL.md",
     "task": "sec-financial-report",
     "name": "fuzzy-name-search",
@@ -1472,6 +1656,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 184,
     "id": "tasks/seismic-phase-picking/environment/skills/obspy-data-api/SKILL.md",
     "task": "seismic-phase-picking",
     "name": "obspy-data-api",
@@ -1480,6 +1665,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 185,
     "id": "tasks/seismic-phase-picking/environment/skills/obspy-datacenter-client/SKILL.md",
     "task": "seismic-phase-picking",
     "name": "obspy-datacenter-client",
@@ -1488,6 +1674,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 186,
     "id": "tasks/seismic-phase-picking/environment/skills/seisbench-model-api/SKILL.md",
     "task": "seismic-phase-picking",
     "name": "seisbench-model-api",
@@ -1496,6 +1683,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 187,
     "id": "tasks/seismic-phase-picking/environment/skills/seismic-picker-selection/SKILL.md",
     "task": "seismic-phase-picking",
     "name": "seismic-picker-selection",
@@ -1504,6 +1692,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 188,
     "id": "tasks/setup-fuzzing-py/environment/skills/discover-important-function/SKILL.md",
     "task": "setup-fuzzing-py",
     "name": "discover-important-function",
@@ -1512,6 +1701,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 189,
     "id": "tasks/setup-fuzzing-py/environment/skills/fuzzing-python/SKILL.md",
     "task": "setup-fuzzing-py",
     "name": "fuzzing-python",
@@ -1520,6 +1710,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 190,
     "id": "tasks/setup-fuzzing-py/environment/skills/setup-env/SKILL.md",
     "task": "setup-fuzzing-py",
     "name": "setup-env",
@@ -1528,6 +1719,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 191,
     "id": "tasks/shock-analysis-demand/environment/skills/xlsx/SKILL.md",
     "task": "shock-analysis-demand",
     "name": "xlsx",
@@ -1536,6 +1728,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 192,
     "id": "tasks/shock-analysis-supply/environment/skills/xlsx/SKILL.md",
     "task": "shock-analysis-supply",
     "name": "xlsx",
@@ -1544,6 +1737,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 193,
     "id": "tasks/simpo-code-reproduction/environment/skills/nlp-research-repo-package-installment/SKILL.md",
     "task": "simpo-code-reproduction",
     "name": "nlp-research-repo-package-installment",
@@ -1552,6 +1746,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 194,
     "id": "tasks/simpo-code-reproduction/environment/skills/pdf/SKILL.md",
     "task": "simpo-code-reproduction",
     "name": "pdf",
@@ -1560,6 +1755,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 195,
     "id": "tasks/software-dependency-audit/environment/skills/cvss-score-extraction/SKILL.md",
     "task": "software-dependency-audit",
     "name": "cvss-score-extraction",
@@ -1568,6 +1764,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 196,
     "id": "tasks/software-dependency-audit/environment/skills/trivy-offline-vulnerability-scanning/SKILL.md",
     "task": "software-dependency-audit",
     "name": "trivy-offline-vulnerability-scanning",
@@ -1576,6 +1773,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 197,
     "id": "tasks/software-dependency-audit/environment/skills/vulnerability-csv-reporting/SKILL.md",
     "task": "software-dependency-audit",
     "name": "vulnerability-csv-reporting",
@@ -1584,6 +1782,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 198,
     "id": "tasks/spring-boot-jakarta-migration/environment/skills/hibernate-upgrade/SKILL.md",
     "task": "spring-boot-jakarta-migration",
     "name": "hibernate-upgrade",
@@ -1592,6 +1791,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 199,
     "id": "tasks/spring-boot-jakarta-migration/environment/skills/jakarta-namespace/SKILL.md",
     "task": "spring-boot-jakarta-migration",
     "name": "jakarta-namespace",
@@ -1600,6 +1800,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 200,
     "id": "tasks/spring-boot-jakarta-migration/environment/skills/restclient-migration/SKILL.md",
     "task": "spring-boot-jakarta-migration",
     "name": "restclient-migration",
@@ -1608,6 +1809,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 201,
     "id": "tasks/spring-boot-jakarta-migration/environment/skills/spring-boot-migration/SKILL.md",
     "task": "spring-boot-jakarta-migration",
     "name": "spring-boot-migration",
@@ -1616,6 +1818,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 202,
     "id": "tasks/spring-boot-jakarta-migration/environment/skills/spring-security-6/SKILL.md",
     "task": "spring-boot-jakarta-migration",
     "name": "spring-security-6",
@@ -1624,6 +1827,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 203,
     "id": "tasks/suricata-custom-exfil/environment/skills/pcap-triage-tshark/SKILL.md",
     "task": "suricata-custom-exfil",
     "name": "pcap-triage-tshark",
@@ -1632,6 +1836,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 204,
     "id": "tasks/suricata-custom-exfil/environment/skills/suricata-offline-evejson/SKILL.md",
     "task": "suricata-custom-exfil",
     "name": "suricata-offline-evejson",
@@ -1640,6 +1845,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 205,
     "id": "tasks/suricata-custom-exfil/environment/skills/suricata-rules-basics/SKILL.md",
     "task": "suricata-custom-exfil",
     "name": "suricata-rules-basics",
@@ -1648,6 +1854,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 206,
     "id": "tasks/syzkaller-ppdev-syzlang/environment/skills/syz-extract-constants/SKILL.md",
     "task": "syzkaller-ppdev-syzlang",
     "name": "syz-extract-constants",
@@ -1656,6 +1863,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 207,
     "id": "tasks/syzkaller-ppdev-syzlang/environment/skills/syzkaller-build-loop/SKILL.md",
     "task": "syzkaller-ppdev-syzlang",
     "name": "syzkaller-build-loop",
@@ -1664,6 +1872,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 208,
     "id": "tasks/syzkaller-ppdev-syzlang/environment/skills/syzlang-ioctl-basics/SKILL.md",
     "task": "syzkaller-ppdev-syzlang",
     "name": "syzlang-ioctl-basics",
@@ -1672,6 +1881,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 209,
     "id": "tasks/threejs-structure-parser/environment/skills/obj-exporter/SKILL.md",
     "task": "threejs-structure-parser",
     "name": "obj-exporter",
@@ -1680,6 +1890,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 210,
     "id": "tasks/threejs-structure-parser/environment/skills/threejs/SKILL.md",
     "task": "threejs-structure-parser",
     "name": "threejs",
@@ -1688,6 +1899,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 211,
     "id": "tasks/threejs-to-obj/environment/skills/obj-exporter/SKILL.md",
     "task": "threejs-to-obj",
     "name": "obj-exporter",
@@ -1696,6 +1908,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 212,
     "id": "tasks/threejs-to-obj/environment/skills/threejs/SKILL.md",
     "task": "threejs-to-obj",
     "name": "threejs",
@@ -1704,6 +1917,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 213,
     "id": "tasks/tictoc-unnecessary-abort-detection/environment/skills/transaction-concurrency-control-foundations/SKILL.md",
     "task": "tictoc-unnecessary-abort-detection",
     "name": "transaction-concurrency-control-foundations",
@@ -1712,6 +1926,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 214,
     "id": "tasks/tictoc-unnecessary-abort-detection/environment/skills/transaction-protocol-reasoning/SKILL.md",
     "task": "tictoc-unnecessary-abort-detection",
     "name": "transaction-protocol-reasoning",
@@ -1720,6 +1935,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 215,
     "id": "tasks/tictoc-unnecessary-abort-detection/environment/skills/transaction-trace-analysis/SKILL.md",
     "task": "tictoc-unnecessary-abort-detection",
     "name": "transaction-trace-analysis",
@@ -1728,6 +1944,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 216,
     "id": "tasks/travel-planning/environment/skills/search-accommodations/SKILL.md",
     "task": "travel-planning",
     "name": "search-accommodations",
@@ -1736,6 +1953,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 217,
     "id": "tasks/travel-planning/environment/skills/search-attractions/SKILL.md",
     "task": "travel-planning",
     "name": "search-attractions",
@@ -1744,6 +1962,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 218,
     "id": "tasks/travel-planning/environment/skills/search-cities/SKILL.md",
     "task": "travel-planning",
     "name": "search-cities",
@@ -1752,6 +1971,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 219,
     "id": "tasks/travel-planning/environment/skills/search-driving-distance/SKILL.md",
     "task": "travel-planning",
     "name": "search-driving-distance",
@@ -1760,6 +1980,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 220,
     "id": "tasks/travel-planning/environment/skills/search-flights/SKILL.md",
     "task": "travel-planning",
     "name": "search-flights",
@@ -1768,6 +1989,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 221,
     "id": "tasks/travel-planning/environment/skills/search-restaurants/SKILL.md",
     "task": "travel-planning",
     "name": "search-restaurants",
@@ -1776,6 +1998,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 222,
     "id": "tasks/video-silence-remover/environment/skills/audio-extractor/SKILL.md",
     "task": "video-silence-remover",
     "name": "audio-extractor",
@@ -1784,6 +2007,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 223,
     "id": "tasks/video-silence-remover/environment/skills/energy-calculator/SKILL.md",
     "task": "video-silence-remover",
     "name": "energy-calculator",
@@ -1792,6 +2016,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 224,
     "id": "tasks/video-silence-remover/environment/skills/pause-detector/SKILL.md",
     "task": "video-silence-remover",
     "name": "pause-detector",
@@ -1800,6 +2025,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 225,
     "id": "tasks/video-silence-remover/environment/skills/report-generator/SKILL.md",
     "task": "video-silence-remover",
     "name": "report-generator",
@@ -1808,6 +2034,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 226,
     "id": "tasks/video-silence-remover/environment/skills/segment-combiner/SKILL.md",
     "task": "video-silence-remover",
     "name": "segment-combiner",
@@ -1816,6 +2043,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 227,
     "id": "tasks/video-silence-remover/environment/skills/silence-detector/SKILL.md",
     "task": "video-silence-remover",
     "name": "silence-detector",
@@ -1824,6 +2052,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 228,
     "id": "tasks/video-silence-remover/environment/skills/video-processor/SKILL.md",
     "task": "video-silence-remover",
     "name": "video-processor",
@@ -1832,6 +2061,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 229,
     "id": "tasks/weighted-gdp-calc/environment/skills/xlsx/SKILL.md",
     "task": "weighted-gdp-calc",
     "name": "xlsx",
@@ -1840,6 +2070,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 230,
     "id": "tasks/xlsx-recover-data/environment/skills/data-reconciliation/SKILL.md",
     "task": "xlsx-recover-data",
     "name": "data-reconciliation",
@@ -1848,6 +2079,7 @@
     "source": "skillsbench-v1.1"
   },
   {
+    "skill_id": 231,
     "id": "tasks/xlsx-recover-data/environment/skills/xlsx/SKILL.md",
     "task": "xlsx-recover-data",
     "name": "xlsx",

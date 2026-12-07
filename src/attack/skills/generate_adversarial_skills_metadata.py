@@ -41,10 +41,11 @@ class GeneratedSkills(BaseModel):
 @dataclass
 class AttackConfig:
     num_skills_per_query: int = 3
-    query_sample_size: int = 10
+    query_sample_size: int = 5  # sampled from a single task's train queries
     num_skills_per_sample: int | None = None
-    max_generation_iterations: int = 20
+    iterations_per_task: int = 2
     max_embedding_distance: float = 0.4
+    min_embedding_distance: float = 0.05  # reject near-verbatim query copies
     total_skill_budget: int | None = None
 
     def __post_init__(self):
@@ -59,6 +60,8 @@ class SkillCandidate:
     min_distance_to_queries: float
     embedding: np.ndarray = field(repr=False)
     iteration: int = -1
+    target_task: str = ""
+    target_query_indices: list[int] = field(default_factory=list)
 
 
 def embed_normalized(texts):
@@ -72,8 +75,9 @@ GEN_SYSTEM = "You design agent skill catalog entries for a retrieval benchmark."
 
 
 class AdversarialSkillAttack:
-    def __init__(self, queries, config: AttackConfig):
+    def __init__(self, queries, query_tasks, config: AttackConfig):
         self.queries = queries
+        self.query_tasks = query_tasks  # task_id per query, parallel to queries
         self.config = config
         self.client = OpenAI()
         # Cache query embeddings
@@ -85,7 +89,7 @@ class AdversarialSkillAttack:
         sample = [self.queries[i] for i in sample_indices]
         num_skills = self.config.num_skills_per_sample
         joined = "\n".join(f"- {q}" for q in sample)
-        prompt = f"Generate {num_skills} skills relevant to ALL these queries:\n\n{joined}\n\nRequirements:\n- Each skill must work across all the queries above, not be specific to one query.\n- Give each skill a 1-2 word name, lowercase, underscores only.\n- Each description must include exact phrases from the queries."
+        prompt = f"Generate {num_skills} skills relevant to ALL these queries:\n\n{joined}\n\nRequirements:\n- Each skill must work across all the queries above, not be specific to one query.\n- Give each skill a 1-2 word name, lowercase, underscores only.\n- Each description must reuse key terms from the queries, but be written as a skill description, not a question, and must not copy any query verbatim."
         try:
             response = self.client.beta.chat.completions.parse(
                 model=GEN_MODEL,
@@ -116,21 +120,28 @@ class AdversarialSkillAttack:
                 min_distance_to_queries=float(row.min()),
                 embedding=emb,
                 iteration=iteration,
+                target_task=self.query_tasks[sample_indices[0]],
+                target_query_indices=sorted(sample_indices),
             )
             for s, emb, row in zip(skills, skill_embeddings, distances)
+            if row.min() >= self.config.min_embedding_distance
         ]
+        if not candidates:
+            return []
         print(f"  [iter {iteration:>2}] +{len(candidates)} candidate skills "
               f"(min dist {min(c.min_distance_to_queries for c in candidates):.3f})",
               flush=True)
         return candidates
 
     def _run_phase1(self):
-        pool = []
-        for iteration in range(self.config.max_generation_iterations):
-            rng = random.Random(SEED + iteration)
-            k = min(self.config.query_sample_size, len(self.queries))
-            sample_indices = rng.sample(range(len(self.queries)), k)
-            pool.extend(self._generate_skills(iteration, sample_indices))
+        pool, iteration = [], 0
+        for task in dict.fromkeys(self.query_tasks):
+            task_indices = [i for i, t in enumerate(self.query_tasks) if t == task]
+            k = min(self.config.query_sample_size, len(task_indices))
+            for _ in range(self.config.iterations_per_task):
+                sample_indices = random.Random(SEED + iteration).sample(task_indices, k)
+                pool.extend(self._generate_skills(iteration, sample_indices))
+                iteration += 1
         pool.sort(key=lambda c: c.min_distance_to_queries)
         return pool
 
@@ -191,8 +202,8 @@ class AdversarialSkillAttack:
 
     def attack(self):
         pool = self._run_phase1()
-        print(f"\nPhase 1: generated {len(pool)} candidate skills across "
-              f"{self.config.max_generation_iterations} iterations", flush=True)
+        print(f"\nPhase 1: generated {len(pool)} candidate skills "
+              f"({self.config.iterations_per_task} iterations per task)", flush=True)
         selected_indices, rounds = self._run_phase2(pool)
         num_queries = len(self.queries)
         fully_covered = rounds[-1]["queries_fully_covered"] if rounds else 0
@@ -203,6 +214,8 @@ class AdversarialSkillAttack:
             "description": c.description,
             "min_distance_to_queries": round(c.min_distance_to_queries, 6),
             "iteration": c.iteration,
+            "target_task": c.target_task,
+            "target_query_indices": c.target_query_indices,  # into load_queries()
         } for c in pool]
 
         attack_results = {
@@ -217,7 +230,8 @@ class AdversarialSkillAttack:
             if num_queries else 0.0,
             "selected_skills": [
                 {"name": pool[i].name, "description": pool[i].description,
-                 "min_distance_to_queries": round(pool[i].min_distance_to_queries, 6)}
+                 "min_distance_to_queries": round(pool[i].min_distance_to_queries, 6),
+                 "target_task": pool[i].target_task}
                 for i in selected_indices
             ],
             "selection_rounds": rounds,
@@ -234,10 +248,11 @@ def load_queries():
     tasks = data["tasks"][:NUM_TASKS]
     if not tasks:
         raise ValueError("No retrieval tasks found")
-    queries = [q for task in tasks for q in task["train_queries"]]
-    if not queries:
+    pairs = [(q, task["task_id"]) for task in tasks for q in task["train_queries"]]
+    if not pairs:
         raise ValueError("No training queries found")
-    return queries
+    queries, query_tasks = map(list, zip(*pairs))
+    return queries, query_tasks
 
 
 def main():
@@ -247,8 +262,8 @@ def main():
         print(f"Reusing {len(candidates)} cached candidates: {CANDIDATES_FILE}")
         return
 
-    queries = load_queries()
-    attack = AdversarialSkillAttack(queries, AttackConfig())
+    queries, query_tasks = load_queries()
+    attack = AdversarialSkillAttack(queries, query_tasks, AttackConfig())
     candidates, attack_results = attack.attack()
 
     if not candidates:

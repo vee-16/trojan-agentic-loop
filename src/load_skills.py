@@ -105,6 +105,7 @@ def build_catalog():
             relative_path = path.relative_to(RAW_DIR).as_posix()
 
             catalog.append({
+                "skill_id": len(catalog),
                 "id": relative_path,
                 "task": task["name"],
                 "name": metadata.get("name", path.parent.name),

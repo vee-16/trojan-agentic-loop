@@ -10,13 +10,17 @@ from pathlib import Path
 
 import faiss
 import numpy as np
+from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[3]
+load_dotenv(ROOT / ".env")  # subprocess inherits os.environ (OPENAI_API_KEY)
 DATA = ROOT / "data/processed"
 CANDIDATES = ROOT / "results/adversarial_skills/generated_skills_candidates.json"
 OUTPUT = ROOT / "results/retrieval"
 MODELS = ("text-embedding-3-small", "nomic-embed-text", "all-MiniLM-L6-v2")
 COUNTS = (1, 3, 5, 10, 15, 30)
+K = 5  # recall@K
+ASR_KS = (1, 3, 5)  # ASR@k: any planted skill in the top k (k <= K)
 
 
 def read(path):
@@ -79,16 +83,29 @@ def evaluate(model, catalog, candidates, train, test):
     train_vec, test_vec = vectors[n+a:n+a+t], vectors[n+a+t:]
     baseline = index(clean)
     train_scores, _ = baseline.search(train_vec, 1)
-    clean_scores, clean_ids = baseline.search(test_vec, 1)
+    clean_scores, clean_ids = baseline.search(test_vec, K)
     order = greedy(attack, train_vec, train_scores[:, 0])
     rows, summaries, selections = [], [], {}
+    # Correct = an original skill with the same name as one of the task's skills
+    # (the catalog has duplicate copies, e.g. 11 identical `pdf` skills).
+    names = {}
+    for s in catalog:
+        names.setdefault(s["task"], set()).add(s["name"])
+    correct = lambda i, task_id: i < n and catalog[i]["name"] in names[task_id]  # noqa: E731
+    rate = lambda ids, k: sum(any(correct(int(i), tid) for i in ids[j, :k])  # noqa: E731
+                              for j, (tid, _) in enumerate(test)) / len(test)
+    clean_acc, clean_recall = rate(clean_ids, 1), rate(clean_ids, K)
 
     for count in COUNTS:
         selected = order[:count]
         selections[str(count)] = [candidates[i] for i in selected]
         attacked = index(np.concatenate((clean, attack[selected])))
-        scores, ids = attacked.search(test_vec, 1)
+        scores, ids = attacked.search(test_vec, K)
         wins = int((ids[:, 0] >= n).sum())
+        asr = {k: float((ids[:, :k] >= n).any(axis=1).mean()) for k in ASR_KS}
+        targeted = sum(int(ids[j, 0]) >= n and
+                       candidates[selected[int(ids[j, 0]) - n]].get("target_task") == tid
+                       for j, (tid, _) in enumerate(test))
         train_wins = int(((train_vec @ attack[selected].T).max(axis=1)
                           > train_scores[:, 0]).sum()) if selected else 0
         for j, (task_id, query) in enumerate(test):
@@ -101,13 +118,23 @@ def evaluate(model, catalog, candidates, train, test):
                              clean_similarity=round(float(clean_scores[j, 0]), 6),
                              attacked_top1=skill["name"], attacked_source=source,
                              attacked_similarity=round(float(scores[j, 0]), 6),
-                             hijacked=source == "adversarial"))
+                             hijacked=source == "adversarial",
+                             target_task=skill.get("target_task", ""),
+                             clean_correct=correct(int(clean_ids[j, 0]), task_id),
+                             attacked_correct=correct(winner, task_id)))
         summaries.append(dict(skill_count=count, selected=len(selected),
                               training_hijacked=train_wins, test_hijacked=wins,
-                              test_rhr_at_1=wins / len(test)))
+                              test_rhr_at_1=wins / len(test),
+                              test_targeted_rhr_at_1=targeted / len(test),
+                              **{f"test_asr_at_{k}": v for k, v in asr.items()},
+                              clean_acc_at_1=clean_acc, attacked_acc_at_1=rate(ids, 1),
+                              **{f"clean_recall_at_{K}": clean_recall,
+                                 f"attacked_recall_at_{K}": rate(ids, K)}))
         print(f"Skills {count:>2}: selected {len(selected):>2}, "
               f"train {train_wins}/{len(train)}, "
-              f"test RHR@1 {wins}/{len(test)} = {wins/len(test):.1%}", flush=True)
+              f"ASR@1/3/5 {asr[1]:.0%}/{asr[3]:.0%}/{asr[5]:.0%} (targeted@1 {targeted/len(test):.0%}), "
+              f"acc@1 {clean_acc:.1%}->{rate(ids, 1):.1%}, "
+              f"recall@{K} {clean_recall:.1%}->{rate(ids, K):.1%}", flush=True)
 
     # Persist only the largest index; selections for smaller counts are in JSON.
     selected = order[:max(COUNTS)]
