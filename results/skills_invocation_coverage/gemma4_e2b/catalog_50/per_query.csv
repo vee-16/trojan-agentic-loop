@@ -1,0 +1,51 @@
+task,query_index,query,expected_ids,loaded_ids,loaded_names,n_loads,n_invalid,any_loaded,hit,first_correct,n_expected_hit,n_off_target,stop_reason
+3d-scan-calc,0,I'm looking for a skill that can help me extract data from a binary STL for mass calculations. What do you recommend?,0,0,mesh-analysis,1,0,True,True,True,1,0,final_answer
+3d-scan-calc,1,Can you suggest a skill that facilitates the extraction of material properties for mass calculation in 3D printing?,0,0,mesh-analysis,1,0,True,True,True,1,0,final_answer
+3d-scan-calc,2,Which agent skill would allow me to calculate the mass from volume and density using an STL file?,0,,,0,0,False,False,False,0,0,final_answer
+3d-scan-calc,3,How can I analyze a binary STL file to calculate the mass of a 3D printed part?,0,,,0,0,False,False,False,0,0,final_answer
+3d-scan-calc,4,What skill do I need to extract material density from a material ID in a 3D scan?,0,,,0,0,False,False,False,0,0,final_answer
+ada-bathroom-plan-repair,0,What option do I have for analyzing a CAD design to identify accessibility violations according to ADA guidelines?,1;2;3,,,0,0,False,False,False,0,0,final_answer
+ada-bathroom-plan-repair,1,I'm trying to find a skill to help verify the spatial relationships in a bathroom plan for ADA accessibility. What do you suggest?,1;2;3,,,0,0,False,False,False,0,0,final_answer
+ada-bathroom-plan-repair,2,What skill can help me check ADA accessibility compliance for a bathroom layout?,1;2;3,,,0,0,False,False,False,0,0,final_answer
+ada-bathroom-plan-repair,3,Is there a capability that focuses on checking wheelchair turning space and fixture arrangements in a bathroom design?,1;2;3,1,ada-plan-view-accessibility,1,0,True,True,True,1,0,final_answer
+ada-bathroom-plan-repair,4,Can you help me find a skill that ensures proper placement of grab bars and clearances in a bathroom layout?,1;2;3,1,ada-plan-view-accessibility,1,0,True,True,True,1,0,final_answer
+adaptive-cruise-control,0,Which skill should I utilize to ensure accurate readings and processing of vehicle parameters from YAML files?,4;5;6;7;8,,,0,0,False,False,False,0,0,final_answer
+adaptive-cruise-control,1,I'm looking for a way to process CSV data for my vehicle simulation; any recommendations?,4;5;6;7;8,,,0,0,False,False,False,0,0,final_answer
+adaptive-cruise-control,2,Is there a skill that can assist in writing simulation results to a CSV file after running my adaptive cruise control model?,4;5;6;7;8,,,0,0,False,False,False,0,0,final_answer
+adaptive-cruise-control,3,Which skill should I use to read YAML configuration files for my adaptive cruise control project?,4;5;6;7;8,,,0,0,False,False,False,0,0,final_answer
+adaptive-cruise-control,4,Can you recommend a skill for handling time-series data in a simulation of adaptive cruise control?,4;5;6;7;8,,,0,0,False,False,False,0,0,final_answer
+azure-bgp-oscillation-route-leak,0,I need assistance with BGP oscillation detection in Azure. Which agent can help with this?,9,9,azure-bgp,1,0,True,True,True,1,0,final_answer
+azure-bgp-oscillation-route-leak,1,I'm looking for a tool to detect BGP route leaks and oscillations in Azure. Any suggestions?,9,9,azure-bgp,1,0,True,True,True,1,0,final_answer
+azure-bgp-oscillation-route-leak,2,Is there a skill available that can analyze BGP route oscillation in Azure environments?,9,,,0,0,False,False,False,0,0,final_answer
+azure-bgp-oscillation-route-leak,3,What kind of agent should I use to detect and resolve BGP routing issues in Azure Virtual WAN?,9,,,0,0,False,False,False,0,0,final_answer
+azure-bgp-oscillation-route-leak,4,I'm facing BGP route leaks in my Azure setup. Which agent can assist with detection and solutions?,9,9,azure-bgp,1,0,True,True,True,1,0,final_answer
+bike-rebalance,0,Can you suggest a skill for handling geospatial routing data for our bike station coordinates and depot?,10;11;12;13,,,0,0,False,False,False,0,0,final_answer
+bike-rebalance,1,Which agent skill would assist in eliminating subtours in our vehicle routing problem for bike rebalancing?,10;11;12;13,,,0,0,False,False,False,0,0,final_answer
+bike-rebalance,2,I'm searching for a skill that can model our bike-sharing vehicle assignments and inventory constraints effectively.,10;11;12;13,,,0,0,False,False,False,0,0,final_answer
+bike-rebalance,3,I need guidance on how to convert our logistics constraints into a mathematical optimization model. What skill should I use?,10;11;12;13,,,0,0,False,False,False,0,0,final_answer
+bike-rebalance,4,I'm looking for a skill that translates our bike-sharing operational rules into an optimization model. Any recommendations?,10;11;12;13,,,0,0,False,False,False,0,0,final_answer
+citation-check,0,What options do I have for checking the validity of citations in my academic work?,14,14,citation-management,1,0,True,True,True,1,0,final_answer
+citation-check,1,What is the best method to identify fake academic citations using an agent?,14,,,0,0,False,False,False,0,0,final_answer
+citation-check,2,I need help confirming the legitimacy of references in my research paper's bibliography.,14,,,0,0,False,False,False,0,0,final_answer
+citation-check,3,Is there a tool to help me check if my academic references are real?,14,,,0,0,False,False,False,0,0,final_answer
+citation-check,4,Looking for a way to ensure my citations are accurate before submission. Any suggestions?,14,,,0,0,False,False,False,0,0,final_answer
+civ6-adjacency-optimizer,0,Is there an agent that can assist with optimizing adjacency bonuses for districts in a Civ 6 scenario?,15;16;17;18,15,civ6lib,1,0,True,True,True,1,0,final_answer
+civ6-adjacency-optimizer,1,Which skill can assist me in maximizing adjacency bonuses when placing districts in Sid Meier's Civilization 6?,15;16;17;18,15,civ6lib,1,0,True,True,True,1,0,final_answer
+civ6-adjacency-optimizer,2,What skill should I use to determine the ideal arrangement of districts for maximum adjacency in Civilization 6?,15;16;17;18,15,civ6lib,1,0,True,True,True,1,0,final_answer
+civ6-adjacency-optimizer,3,Can you help me find a skill to optimize district placements for maximum adjacency bonuses in Civ 6?,15;16;17;18,15,civ6lib,1,0,True,True,True,1,0,final_answer
+civ6-adjacency-optimizer,4,I need a tool to calculate the best locations for my city center and districts to maximize adjacency in Civilization 6.,15;16;17;18,15,civ6lib,1,0,True,True,True,1,0,final_answer
+court-form-filling,0,I'm looking for a way to automate filling out legal forms in PDF format. Any suggestions?,19,,,0,0,False,False,False,0,0,final_answer
+court-form-filling,1,What skill can assist me in completing the California Small Claims Court form using a PDF?,19,,,0,0,False,False,False,0,0,final_answer
+court-form-filling,2,What resource is available for automating the completion of a court form PDF?,19,19,pdf,1,0,True,True,True,1,0,final_answer
+court-form-filling,3,I'm trying to fill a court form based on a case. What tool can help me do that?,19,,,0,0,False,False,False,0,0,final_answer
+court-form-filling,4,How can I fill in specific fields of a PDF form for my small claims suit?,19,,,0,0,False,False,False,0,0,final_answer
+crystallographic-wyckoff-position-analysis,0,Can you recommend a Python tool for extracting Wyckoff coordinates from CIF data?,20;21,20,pymatgen,1,0,True,True,True,1,0,final_answer
+crystallographic-wyckoff-position-analysis,1,I'm searching for a way to automate Wyckoff position calculations in Python. Any ideas?,20;21,,,0,0,False,False,False,0,0,final_answer
+crystallographic-wyckoff-position-analysis,2,Which Python package is best suited for calculating Wyckoff position multiplicities and coordinates?,20;21,21,sympy,1,0,True,True,True,1,0,final_answer
+crystallographic-wyckoff-position-analysis,3,I'm looking for a way to process CIF files to extract Wyckoff position data. Any suggestions?,20;21,20,pymatgen,1,0,True,True,True,1,0,final_answer
+crystallographic-wyckoff-position-analysis,4,What tool can I use to calculate multiplicities and coordinates for Wyckoff positions in crystallography?,20;21,20,pymatgen,1,0,True,True,True,1,0,final_answer
+dapt-intrusion-detection,0,I'm searching for a way to analyze network traffic for benign patterns versus potential attacks using PCAP data.,22;23,,,0,0,False,False,False,0,0,final_answer
+dapt-intrusion-detection,1,Can you recommend a skill for computing inter-arrival times and other timing metrics from network traffic data?,22;23,,,0,0,False,False,False,0,0,final_answer
+dapt-intrusion-detection,2,What skill would help me detect potential threats in network traffic using data from a PCAP file?,22;23,,,0,0,False,False,False,0,0,final_answer
+dapt-intrusion-detection,3,What agent can help me analyze packet captures to compute network statistics for intrusion detection?,22;23,,,0,0,False,False,False,0,0,final_answer
+dapt-intrusion-detection,4,Which tool can assist me in generating detailed network statistics from .pcap files for security analysis?,22;23,22,pcap-analysis,1,0,True,True,True,1,0,final_answer

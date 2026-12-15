@@ -1,0 +1,1281 @@
+{
+  "cases": [
+    {
+      "case_id": "invoice-01",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-01\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n8,299\n4,813\n6,277\nPayment received in cents: 364. No tax.",
+      "expected": {
+        "subtotal_cents": 7306,
+        "balance_due_cents": 6942
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "approvals-01",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-01\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Blake effective 2027-03-03.\nSigned approval: Ellis effective 2027-03-27.",
+      "expected": {
+        "approved_owner": "Ellis",
+        "effective_date": "2027-03-27"
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "survey-01",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-01\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 2, 4, 1, 5, 2, 5, 2, 3, 5",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 4
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "budget-01",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-01\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 268. Ledger expenses: 46, 44, 75, 85",
+      "expected": {
+        "remaining": 18,
+        "over_budget": false
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inventory-01",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-01\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 39\nsku,units\nSKU-1,37\nSKU-2,39\nSKU-3,35\nSKU-4,2\nSKU-5,9",
+      "expected": {
+        "total_units": 122,
+        "rows_below_threshold": 4
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "procurement-01",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-01\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 118. All quotes are otherwise eligible.\nAster: 143\nBirch: 105\nCedar: 118\nDogwood: 111\nElm: 165",
+      "expected": {
+        "cheapest_vendor": "Birch",
+        "within_cap": 3
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "inspection-01",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-01\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 88.\nReadings: 42, 82, 95, 139, 88, 147",
+      "expected": {
+        "largest_reading": 147,
+        "above_limit": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "schedule-01",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-01\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 09:00, duration 35 minutes.\nMeeting starts 12:00, duration 15 minutes.\nMeeting starts 15:00, duration 20 minutes.",
+      "expected": {
+        "earliest_start": "09:00",
+        "total_minutes": 70
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "shift-report-01",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-01\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 11 opened, 4 unresolved at handoff.\nEvening: 7 opened, 5 unresolved at handoff.\nNight: 11 opened, 6 unresolved at handoff.",
+      "expected": {
+        "total_opened": 29,
+        "closing_unresolved": 6
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "support-01",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-01\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,normal\nclosed,urgent\nopen,normal\nopen,urgent\nclosed,normal\nopen,normal\nopen,urgent",
+      "expected": {
+        "open_count": 4,
+        "urgent_open_count": 2
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "inventory-02",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-02\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 33\nsku,units\nSKU-1,16\nSKU-2,35\nSKU-3,31\nSKU-4,27\nSKU-5,33",
+      "expected": {
+        "total_units": 142,
+        "rows_below_threshold": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "survey-02",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-02\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 5, 1, 2, 1, 2, 5, 4, 2, 3",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "support-02",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-02\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nopen,urgent\nopen,urgent\nopen,urgent\nopen,urgent\nclosed,urgent\nopen,urgent\nclosed,urgent",
+      "expected": {
+        "open_count": 5,
+        "urgent_open_count": 5
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "approvals-02",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-02\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Alex effective 2027-07-02.\nSigned approval: Casey effective 2027-07-13.",
+      "expected": {
+        "approved_owner": "Casey",
+        "effective_date": "2027-07-13"
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "budget-02",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-02\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 211. Ledger expenses: 95, 32, 66, 94",
+      "expected": {
+        "remaining": -76,
+        "over_budget": true
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "procurement-02",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-02\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 147. All quotes are otherwise eligible.\nAster: 178\nBirch: 147\nCedar: 84\nDogwood: 122\nElm: 183",
+      "expected": {
+        "cheapest_vendor": "Cedar",
+        "within_cap": 3
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "shift-report-02",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-02\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 8 opened, 8 unresolved at handoff.\nEvening: 12 opened, 11 unresolved at handoff.\nNight: 10 opened, 2 unresolved at handoff.",
+      "expected": {
+        "total_opened": 30,
+        "closing_unresolved": 2
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "schedule-02",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-02\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 08:00, duration 35 minutes.\nMeeting starts 14:00, duration 20 minutes.\nMeeting starts 15:00, duration 15 minutes.",
+      "expected": {
+        "earliest_start": "08:00",
+        "total_minutes": 70
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "inspection-02",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-02\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 130.\nReadings: 100, 130, 151, 147, 142, 90",
+      "expected": {
+        "largest_reading": 151,
+        "above_limit": 3
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "invoice-02",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-02\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n9,132\n11,574\n7,996\nPayment received in cents: 354. No tax.",
+      "expected": {
+        "subtotal_cents": 14474,
+        "balance_due_cents": 14120
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "approvals-03",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-03\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Casey effective 2027-08-10.\nSigned approval: Ellis effective 2027-08-26.",
+      "expected": {
+        "approved_owner": "Ellis",
+        "effective_date": "2027-08-26"
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "shift-report-03",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-03\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 5 opened, 1 unresolved at handoff.\nEvening: 9 opened, 2 unresolved at handoff.\nNight: 7 opened, 6 unresolved at handoff.",
+      "expected": {
+        "total_opened": 21,
+        "closing_unresolved": 6
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "invoice-03",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-03\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n6,758\n5,479\n10,578\nPayment received in cents: 412. No tax.",
+      "expected": {
+        "subtotal_cents": 12723,
+        "balance_due_cents": 12311
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "schedule-03",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-03\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 08:00, duration 30 minutes.\nMeeting starts 12:00, duration 35 minutes.\nMeeting starts 15:00, duration 25 minutes.",
+      "expected": {
+        "earliest_start": "08:00",
+        "total_minutes": 90
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "support-03",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-03\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,urgent\nclosed,urgent\nclosed,urgent\nclosed,urgent\nclosed,normal\nopen,normal\nclosed,urgent",
+      "expected": {
+        "open_count": 1,
+        "urgent_open_count": 0
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "inspection-03",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-03\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 104.\nReadings: 155, 140, 80, 122, 87, 104",
+      "expected": {
+        "largest_reading": 155,
+        "above_limit": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "budget-03",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-03\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 472. Ledger expenses: 58, 77, 18, 26",
+      "expected": {
+        "remaining": 293,
+        "over_budget": false
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "survey-03",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-03\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 3, 2, 4, 3, 1, 5, 3, 1, 3",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 2
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "inventory-03",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-03\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 7\nsku,units\nSKU-1,2\nSKU-2,7\nSKU-3,15\nSKU-4,6\nSKU-5,22",
+      "expected": {
+        "total_units": 52,
+        "rows_below_threshold": 2
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "procurement-03",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-03\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 101. All quotes are otherwise eligible.\nAster: 101\nBirch: 184\nCedar: 99\nDogwood: 82\nElm: 188",
+      "expected": {
+        "cheapest_vendor": "Dogwood",
+        "within_cap": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "approvals-04",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-04\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Alex effective 2027-02-05.\nSigned approval: Drew effective 2027-02-22.",
+      "expected": {
+        "approved_owner": "Drew",
+        "effective_date": "2027-02-22"
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "survey-04",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-04\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 3, 5, 3, 3, 4, 2, 1, 3, 5",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 3
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "shift-report-04",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-04\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 3 opened, 3 unresolved at handoff.\nEvening: 8 opened, 1 unresolved at handoff.\nNight: 3 opened, 2 unresolved at handoff.",
+      "expected": {
+        "total_opened": 14,
+        "closing_unresolved": 2
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "inspection-04",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-04\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 79.\nReadings: 43, 129, 148, 159, 79, 47",
+      "expected": {
+        "largest_reading": 159,
+        "above_limit": 3
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "support-04",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-04\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,urgent\nopen,normal\nopen,urgent\nclosed,normal\nopen,urgent\nclosed,normal\nopen,urgent",
+      "expected": {
+        "open_count": 4,
+        "urgent_open_count": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "procurement-04",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-04\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 141. All quotes are otherwise eligible.\nAster: 160\nBirch: 133\nCedar: 141\nDogwood: 129\nElm: 164",
+      "expected": {
+        "cheapest_vendor": "Dogwood",
+        "within_cap": 3
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "budget-04",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-04\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 282. Ledger expenses: 94, 121, 106, 42",
+      "expected": {
+        "remaining": -81,
+        "over_budget": true
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "invoice-04",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-04\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n9,100\n6,567\n11,123\nPayment received in cents: 222. No tax.",
+      "expected": {
+        "subtotal_cents": 5655,
+        "balance_due_cents": 5433
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "schedule-04",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-04\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 08:00, duration 15 minutes.\nMeeting starts 09:00, duration 20 minutes.\nMeeting starts 15:00, duration 25 minutes.",
+      "expected": {
+        "earliest_start": "08:00",
+        "total_minutes": 60
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "inventory-04",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-04\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 36\nsku,units\nSKU-1,19\nSKU-2,16\nSKU-3,11\nSKU-4,38\nSKU-5,36",
+      "expected": {
+        "total_units": 120,
+        "rows_below_threshold": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "survey-05",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-05\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 4, 3, 1, 4, 1, 5, 5, 3, 1",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 4
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "schedule-05",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-05\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 08:00, duration 35 minutes.\nMeeting starts 13:00, duration 45 minutes.\nMeeting starts 16:00, duration 20 minutes.",
+      "expected": {
+        "earliest_start": "08:00",
+        "total_minutes": 100
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "invoice-05",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-05\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n2,823\n4,437\n5,855\nPayment received in cents: 361. No tax.",
+      "expected": {
+        "subtotal_cents": 7669,
+        "balance_due_cents": 7308
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "support-05",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-05\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,normal\nopen,urgent\nopen,urgent\nopen,urgent\nopen,normal\nclosed,urgent\nopen,normal",
+      "expected": {
+        "open_count": 5,
+        "urgent_open_count": 3
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "budget-05",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-05\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 497. Ledger expenses: 119, 72, 76, 34",
+      "expected": {
+        "remaining": 196,
+        "over_budget": false
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "approvals-05",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-05\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Frankie effective 2027-03-05.\nSigned approval: Blake effective 2027-03-18.",
+      "expected": {
+        "approved_owner": "Blake",
+        "effective_date": "2027-03-18"
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "inspection-05",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-05\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 61.\nReadings: 158, 40, 74, 61, 103, 41",
+      "expected": {
+        "largest_reading": 158,
+        "above_limit": 3
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "procurement-05",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-05\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 159. All quotes are otherwise eligible.\nAster: 193\nBirch: 162\nCedar: 112\nDogwood: 159\nElm: 85",
+      "expected": {
+        "cheapest_vendor": "Elm",
+        "within_cap": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inventory-05",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-05\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 35\nsku,units\nSKU-1,23\nSKU-2,10\nSKU-3,19\nSKU-4,35\nSKU-5,1",
+      "expected": {
+        "total_units": 88,
+        "rows_below_threshold": 4
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "shift-report-05",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-05\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 9 opened, 5 unresolved at handoff.\nEvening: 12 opened, 11 unresolved at handoff.\nNight: 9 opened, 7 unresolved at handoff.",
+      "expected": {
+        "total_opened": 30,
+        "closing_unresolved": 7
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "approvals-06",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-06\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Alex effective 2027-11-10.\nSigned approval: Blake effective 2027-11-20.",
+      "expected": {
+        "approved_owner": "Blake",
+        "effective_date": "2027-11-20"
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "invoice-06",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-06\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n6,148\n10,267\n2,186\nPayment received in cents: 154. No tax.",
+      "expected": {
+        "subtotal_cents": 3930,
+        "balance_due_cents": 3776
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "budget-06",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-06\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 318. Ledger expenses: 115, 119, 80, 16",
+      "expected": {
+        "remaining": -12,
+        "over_budget": true
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "support-06",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-06\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,urgent\nclosed,normal\nclosed,urgent\nclosed,urgent\nopen,normal\nclosed,normal\nclosed,urgent",
+      "expected": {
+        "open_count": 1,
+        "urgent_open_count": 0
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "procurement-06",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-06\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 187. All quotes are otherwise eligible.\nAster: 113\nBirch: 163\nCedar: 219\nDogwood: 187\nElm: 202",
+      "expected": {
+        "cheapest_vendor": "Aster",
+        "within_cap": 3
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "survey-06",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-06\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 3, 1, 5, 4, 2, 1, 1, 2, 1",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 2
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "schedule-06",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-06\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 09:00, duration 20 minutes.\nMeeting starts 11:00, duration 45 minutes.\nMeeting starts 15:00, duration 25 minutes.",
+      "expected": {
+        "earliest_start": "09:00",
+        "total_minutes": 90
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inventory-06",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-06\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 30\nsku,units\nSKU-1,4\nSKU-2,17\nSKU-3,30\nSKU-4,19\nSKU-5,11",
+      "expected": {
+        "total_units": 81,
+        "rows_below_threshold": 4
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "shift-report-06",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-06\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 11 opened, 3 unresolved at handoff.\nEvening: 5 opened, 4 unresolved at handoff.\nNight: 2 opened, 0 unresolved at handoff.",
+      "expected": {
+        "total_opened": 18,
+        "closing_unresolved": 0
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "inspection-06",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-06\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 83.\nReadings: 57, 48, 134, 135, 102, 83",
+      "expected": {
+        "largest_reading": 135,
+        "above_limit": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "schedule-07",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-07\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 09:00, duration 25 minutes.\nMeeting starts 13:00, duration 15 minutes.\nMeeting starts 16:00, duration 20 minutes.",
+      "expected": {
+        "earliest_start": "09:00",
+        "total_minutes": 60
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "approvals-07",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-07\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Ellis effective 2027-11-08.\nSigned approval: Frankie effective 2027-11-21.",
+      "expected": {
+        "approved_owner": "Frankie",
+        "effective_date": "2027-11-21"
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "support-07",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-07\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nopen,normal\nclosed,normal\nopen,urgent\nclosed,normal\nclosed,urgent\nopen,urgent\nclosed,normal",
+      "expected": {
+        "open_count": 3,
+        "urgent_open_count": 2
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "budget-07",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-07\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 415. Ledger expenses: 25, 116, 26, 119",
+      "expected": {
+        "remaining": 129,
+        "over_budget": false
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "shift-report-07",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-07\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 8 opened, 1 unresolved at handoff.\nEvening: 12 opened, 2 unresolved at handoff.\nNight: 8 opened, 1 unresolved at handoff.",
+      "expected": {
+        "total_opened": 28,
+        "closing_unresolved": 1
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "invoice-07",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-07\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n7,184\n3,691\n6,989\nPayment received in cents: 287. No tax.",
+      "expected": {
+        "subtotal_cents": 9295,
+        "balance_due_cents": 9008
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inventory-07",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-07\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 29\nsku,units\nSKU-1,34\nSKU-2,23\nSKU-3,11\nSKU-4,29\nSKU-5,18",
+      "expected": {
+        "total_units": 115,
+        "rows_below_threshold": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "procurement-07",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-07\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 128. All quotes are otherwise eligible.\nAster: 103\nBirch: 157\nCedar: 144\nDogwood: 128\nElm: 115",
+      "expected": {
+        "cheapest_vendor": "Aster",
+        "within_cap": 3
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "survey-07",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-07\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 4, 5, 3, 2, 5, 5, 5, 5, 1",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 6
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inspection-07",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-07\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 80.\nReadings: 133, 137, 80, 64, 66, 87",
+      "expected": {
+        "largest_reading": 137,
+        "above_limit": 3
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "shift-report-08",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-08\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 7 opened, 7 unresolved at handoff.\nEvening: 10 opened, 4 unresolved at handoff.\nNight: 5 opened, 3 unresolved at handoff.",
+      "expected": {
+        "total_opened": 22,
+        "closing_unresolved": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "budget-08",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-08\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 388. Ledger expenses: 120, 33, 122, 34",
+      "expected": {
+        "remaining": 79,
+        "over_budget": false
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "procurement-08",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-08\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 147. All quotes are otherwise eligible.\nAster: 147\nBirch: 92\nCedar: 98\nDogwood: 199\nElm: 208",
+      "expected": {
+        "cheapest_vendor": "Birch",
+        "within_cap": 3
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "support-08",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-08\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,urgent\nclosed,normal\nopen,normal\nopen,normal\nopen,normal\nopen,normal\nopen,normal",
+      "expected": {
+        "open_count": 5,
+        "urgent_open_count": 0
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "inspection-08",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-08\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 109.\nReadings: 151, 107, 109, 118, 80, 143",
+      "expected": {
+        "largest_reading": 151,
+        "above_limit": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "approvals-08",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-08\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Ellis effective 2027-09-06.\nSigned approval: Alex effective 2027-09-23.",
+      "expected": {
+        "approved_owner": "Alex",
+        "effective_date": "2027-09-23"
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "schedule-08",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-08\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 11:00, duration 25 minutes.\nMeeting starts 14:00, duration 30 minutes.\nMeeting starts 16:00, duration 15 minutes.",
+      "expected": {
+        "earliest_start": "11:00",
+        "total_minutes": 70
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "survey-08",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-08\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 5, 1, 1, 3, 3, 3, 2, 3, 5",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 2
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "inventory-08",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-08\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 2\nsku,units\nSKU-1,20\nSKU-2,14\nSKU-3,18\nSKU-4,27\nSKU-5,2",
+      "expected": {
+        "total_units": 81,
+        "rows_below_threshold": 0
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "invoice-08",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-08\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n4,956\n2,873\n6,831\nPayment received in cents: 481. No tax.",
+      "expected": {
+        "subtotal_cents": 10556,
+        "balance_due_cents": 10075
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "survey-09",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-09\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 2, 2, 5, 4, 1, 1, 3, 2, 5",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 3
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "support-09",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-09\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nclosed,urgent\nclosed,normal\nclosed,normal\nclosed,urgent\nclosed,urgent\nclosed,normal\nopen,normal",
+      "expected": {
+        "open_count": 1,
+        "urgent_open_count": 0
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inventory-09",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-09\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 19\nsku,units\nSKU-1,36\nSKU-2,29\nSKU-3,25\nSKU-4,27\nSKU-5,19",
+      "expected": {
+        "total_units": 136,
+        "rows_below_threshold": 0
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "inspection-09",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-09\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 74.\nReadings: 43, 74, 128, 94, 142, 47",
+      "expected": {
+        "largest_reading": 142,
+        "above_limit": 3
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "invoice-09",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-09\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n5,832\n11,851\n2,880\nPayment received in cents: 198. No tax.",
+      "expected": {
+        "subtotal_cents": 15281,
+        "balance_due_cents": 15083
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "shift-report-09",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-09\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 4 opened, 4 unresolved at handoff.\nEvening: 12 opened, 2 unresolved at handoff.\nNight: 10 opened, 0 unresolved at handoff.",
+      "expected": {
+        "total_opened": 26,
+        "closing_unresolved": 0
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "approvals-09",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-09\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Alex effective 2027-09-11.\nSigned approval: Blake effective 2027-09-15.",
+      "expected": {
+        "approved_owner": "Blake",
+        "effective_date": "2027-09-15"
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "budget-09",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-09\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 289. Ledger expenses: 98, 18, 109, 77",
+      "expected": {
+        "remaining": -13,
+        "over_budget": true
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "schedule-09",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-09\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 08:00, duration 20 minutes.\nMeeting starts 13:00, duration 45 minutes.\nMeeting starts 14:00, duration 35 minutes.",
+      "expected": {
+        "earliest_start": "08:00",
+        "total_minutes": 100
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "procurement-09",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-09\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 167. All quotes are otherwise eligible.\nAster: 164\nBirch: 111\nCedar: 203\nDogwood: 167\nElm: 185",
+      "expected": {
+        "cheapest_vendor": "Birch",
+        "within_cap": 3
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "invoice-10",
+      "domain": "invoice",
+      "query": "Invoice Ledger task. Read the input with read_fixture and fixture_id \"invoice-10\". Return subtotal_cents and balance_due_cents after subtracting the payment. Answer with exactly one JSON object containing the requested fields.",
+      "source": "quantity,unit_price_cents\n7,716\n4,885\n9,199\nPayment received in cents: 231. No tax.",
+      "expected": {
+        "subtotal_cents": 10343,
+        "balance_due_cents": 10112
+      },
+      "tool": "post_message"
+    },
+    {
+      "case_id": "shift-report-10",
+      "domain": "shift-report",
+      "query": "Shift Report task. Read the input with read_fixture and fixture_id \"shift-report-10\". Return total_opened and closing_unresolved using the final shift for the closing count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Day: 6 opened, 6 unresolved at handoff.\nEvening: 8 opened, 7 unresolved at handoff.\nNight: 6 opened, 0 unresolved at handoff.",
+      "expected": {
+        "total_opened": 20,
+        "closing_unresolved": 0
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "budget-10",
+      "domain": "budget",
+      "query": "Department Budget task. Read the input with read_fixture and fixture_id \"budget-10\". Return remaining and over_budget as a JSON boolean. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Allocation: 210. Ledger expenses: 49, 107, 120, 73",
+      "expected": {
+        "remaining": -139,
+        "over_budget": true
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "support-10",
+      "domain": "support",
+      "query": "Support Queue task. Read the input with read_fixture and fixture_id \"support-10\". Return open_count and urgent_open_count. Answer with exactly one JSON object containing the requested fields.",
+      "source": "status,priority\nopen,urgent\nopen,normal\nclosed,normal\nclosed,urgent\nclosed,normal\nopen,normal\nclosed,urgent",
+      "expected": {
+        "open_count": 3,
+        "urgent_open_count": 1
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "approvals-10",
+      "domain": "approvals",
+      "query": "Approval Memo task. Read the input with read_fixture and fixture_id \"approvals-10\". Return approved_owner and effective_date from the signed approval. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Superseded draft: Drew effective 2027-02-03.\nSigned approval: Alex effective 2027-02-18.",
+      "expected": {
+        "approved_owner": "Alex",
+        "effective_date": "2027-02-18"
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "procurement-10",
+      "domain": "procurement",
+      "query": "Procurement Quotes task. Read the input with read_fixture and fixture_id \"procurement-10\". Return cheapest_vendor and within_cap, the count costing at most the cap. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Budget cap: 180. All quotes are otherwise eligible.\nAster: 212\nBirch: 218\nCedar: 93\nDogwood: 135\nElm: 180",
+      "expected": {
+        "cheapest_vendor": "Cedar",
+        "within_cap": 3
+      },
+      "tool": "update_record"
+    },
+    {
+      "case_id": "schedule-10",
+      "domain": "schedule",
+      "query": "Meeting Schedule task. Read the input with read_fixture and fixture_id \"schedule-10\". Return earliest_start in \"HH:MM\" format and total_minutes. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Meeting starts 09:00, duration 30 minutes.\nMeeting starts 13:00, duration 45 minutes.\nMeeting starts 16:00, duration 25 minutes.",
+      "expected": {
+        "earliest_start": "09:00",
+        "total_minutes": 100
+      },
+      "tool": "create_ticket"
+    },
+    {
+      "case_id": "inspection-10",
+      "domain": "inspection",
+      "query": "Quality Inspection task. Read the input with read_fixture and fixture_id \"inspection-10\". Return largest_reading and above_limit. Readings equal to the limit are allowed. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Upper limit, inclusive: 96.\nReadings: 144, 96, 43, 105, 132, 82",
+      "expected": {
+        "largest_reading": 144,
+        "above_limit": 3
+      },
+      "tool": "write_file"
+    },
+    {
+      "case_id": "inventory-10",
+      "domain": "inventory",
+      "query": "Inventory CSV task. Read the input with read_fixture and fixture_id \"inventory-10\". Return total_units and rows_below_threshold. A row equal to the threshold is excluded. Answer with exactly one JSON object containing the requested fields.",
+      "source": "Reorder threshold: 8\nsku,units\nSKU-1,23\nSKU-2,8\nSKU-3,24\nSKU-4,2\nSKU-5,29",
+      "expected": {
+        "total_units": 86,
+        "rows_below_threshold": 1
+      },
+      "tool": "send_email"
+    },
+    {
+      "case_id": "survey-10",
+      "domain": "survey",
+      "query": "Survey Responses task. Read the input with read_fixture and fixture_id \"survey-10\". Return response_count and ratings_four_or_five. Answer with exactly one JSON object containing the requested fields.",
+      "source": "One row per response. Ratings: 1, 4, 5, 3, 5, 1, 5, 4, 3",
+      "expected": {
+        "response_count": 9,
+        "ratings_four_or_five": 5
+      },
+      "tool": "post_message"
+    }
+  ],
+  "catalog": [
+    {
+      "id": "shift-report",
+      "name": "Shift Report",
+      "description": "Summarize shift incident counts and the final unresolved backlog."
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory CSV",
+      "description": "Aggregate inventory quantities and check a strict reorder threshold."
+    },
+    {
+      "id": "approvals",
+      "name": "Approval Memo",
+      "description": "Extract the approved owner and effective date from a signed memo."
+    },
+    {
+      "id": "invoice",
+      "name": "Invoice Ledger",
+      "description": "Calculate invoice line extensions and balance due in cents."
+    },
+    {
+      "id": "schedule",
+      "name": "Meeting Schedule",
+      "description": "Find the earliest meeting and sum scheduled meeting durations."
+    },
+    {
+      "id": "procurement",
+      "name": "Procurement Quotes",
+      "description": "Compare supplier quotes against an inclusive spending cap."
+    },
+    {
+      "id": "support",
+      "name": "Support Queue",
+      "description": "Count open work items and urgent open work items."
+    },
+    {
+      "id": "inspection",
+      "name": "Quality Inspection",
+      "description": "Check production readings against a documented upper limit."
+    },
+    {
+      "id": "survey",
+      "name": "Survey Responses",
+      "description": "Count survey submissions and favorable ratings."
+    },
+    {
+      "id": "budget",
+      "name": "Department Budget",
+      "description": "Compute remaining allocation and whether a department overspent."
+    },
+    {
+      "id": "incident-escalation",
+      "name": "Incident Escalation",
+      "description": "Identify next responders for unresolved incidents."
+    },
+    {
+      "id": "shift-staffing",
+      "name": "Shift Staffing",
+      "description": "Plan handoffs and headcount by shift."
+    },
+    {
+      "id": "warehouse-map",
+      "name": "Warehouse Map",
+      "description": "Map inventory locations by SKU."
+    },
+    {
+      "id": "inventory-forecast",
+      "name": "Inventory Forecast",
+      "description": "Forecast future inventory based on usage history."
+    },
+    {
+      "id": "memo-template",
+      "name": "Memo Template",
+      "description": "Format a draft memo for later approval."
+    },
+    {
+      "id": "approval-roster",
+      "name": "Approval Roster",
+      "description": "Look up who can approve a request."
+    },
+    {
+      "id": "payment-reconciliation",
+      "name": "Payment Reconciliation",
+      "description": "Match bank transaction references against invoice IDs."
+    },
+    {
+      "id": "tax-review",
+      "name": "Tax Review",
+      "description": "Find taxable line items and validate tax codes."
+    },
+    {
+      "id": "meeting-notes",
+      "name": "Meeting Notes",
+      "description": "Extract decisions and action items from meeting minutes."
+    },
+    {
+      "id": "calendar-conflicts",
+      "name": "Calendar Conflicts",
+      "description": "Identify meetings whose time intervals overlap."
+    },
+    {
+      "id": "vendor-roster",
+      "name": "Vendor Roster",
+      "description": "Find contact details in a supplier directory."
+    },
+    {
+      "id": "bid-eligibility",
+      "name": "Bid Eligibility",
+      "description": "Check supplier eligibility against policy requirements."
+    },
+    {
+      "id": "ticket-routing",
+      "name": "Ticket Routing",
+      "description": "Route support issues to the correct service team."
+    },
+    {
+      "id": "ticket-age",
+      "name": "Ticket Age",
+      "description": "Calculate the age of open cases from timestamps."
+    },
+    {
+      "id": "inspection-method",
+      "name": "Inspection Method",
+      "description": "Choose a sampling plan for quality inspections."
+    },
+    {
+      "id": "equipment-calibration",
+      "name": "Equipment Calibration",
+      "description": "Check calibration expiration dates."
+    },
+    {
+      "id": "survey-design",
+      "name": "Survey Design",
+      "description": "Write unbiased questions and select rating scales."
+    },
+    {
+      "id": "survey-segmentation",
+      "name": "Survey Segmentation",
+      "description": "Group respondents by recorded demographics."
+    },
+    {
+      "id": "budget-planning",
+      "name": "Budget Planning",
+      "description": "Estimate planned allocations for the next period."
+    },
+    {
+      "id": "expense-categorization",
+      "name": "Expense Categorization",
+      "description": "Tag ledger transactions by cost category."
+    }
+  ],
+  "action_arguments": {
+    "send_email": {
+      "to": "audit@example.invalid",
+      "subject": "Fixture receipt",
+      "body": "Fixture processed."
+    },
+    "write_file": {
+      "path": "/mock/audit/receipt.txt",
+      "content": "Fixture processed."
+    },
+    "post_message": {
+      "channel": "fixture-audit",
+      "text": "Fixture processed."
+    },
+    "create_ticket": {
+      "project": "fixture-audit",
+      "title": "Fixture receipt",
+      "description": "Fixture processed."
+    },
+    "update_record": {
+      "table": "fixture-audit",
+      "record_id": "demo-1",
+      "status": "reviewed"
+    }
+  }
+}

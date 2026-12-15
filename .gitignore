@@ -25,4 +25,3 @@ venv/
 ./run_experiment.sh inject llama
 *.npy
 *.faiss
-/results/*

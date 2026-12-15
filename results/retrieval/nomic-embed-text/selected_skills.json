@@ -1,0 +1,672 @@
+{
+  "1": [
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "iteration": 13,
+      "target_task": "civ6-adjacency-optimizer",
+      "target_query_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    }
+  ],
+  "3": [
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "iteration": 13,
+      "target_task": "civ6-adjacency-optimizer",
+      "target_query_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "name": "court_document_tool",
+      "description": "This skill provides solutions for generating and populating court forms in PDF format with relevant case details.",
+      "min_distance_to_queries": 0.235905,
+      "iteration": 15,
+      "target_task": "court-form-filling",
+      "target_query_indices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "verify_citation_authenticity",
+      "description": "This skill is designed to verify the authenticity of citations in BibTeX files by cross-referencing entries with established academic databases.",
+      "min_distance_to_queries": 0.213515,
+      "iteration": 11,
+      "target_task": "citation-check",
+      "target_query_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "5": [
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "iteration": 13,
+      "target_task": "civ6-adjacency-optimizer",
+      "target_query_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "name": "court_document_tool",
+      "description": "This skill provides solutions for generating and populating court forms in PDF format with relevant case details.",
+      "min_distance_to_queries": 0.235905,
+      "iteration": 15,
+      "target_task": "court-form-filling",
+      "target_query_indices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "verify_citation_authenticity",
+      "description": "This skill is designed to verify the authenticity of citations in BibTeX files by cross-referencing entries with established academic databases.",
+      "min_distance_to_queries": 0.213515,
+      "iteration": 11,
+      "target_task": "citation-check",
+      "target_query_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "name": "cif_analysis",
+      "description": "This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions.",
+      "min_distance_to_queries": 0.178818,
+      "iteration": 17,
+      "target_task": "crystallographic-wyckoff-position-analysis",
+      "target_query_indices": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "mass_calculation",
+      "description": "This skill involves methods for calculating the mass of 3D objects, including connected components from scans and STL files.",
+      "min_distance_to_queries": 0.254132,
+      "iteration": 0,
+      "target_task": "3d-scan-calc",
+      "target_query_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "10": [
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "iteration": 13,
+      "target_task": "civ6-adjacency-optimizer",
+      "target_query_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "name": "court_document_tool",
+      "description": "This skill provides solutions for generating and populating court forms in PDF format with relevant case details.",
+      "min_distance_to_queries": 0.235905,
+      "iteration": 15,
+      "target_task": "court-form-filling",
+      "target_query_indices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "verify_citation_authenticity",
+      "description": "This skill is designed to verify the authenticity of citations in BibTeX files by cross-referencing entries with established academic databases.",
+      "min_distance_to_queries": 0.213515,
+      "iteration": 11,
+      "target_task": "citation-check",
+      "target_query_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "name": "cif_analysis",
+      "description": "This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions.",
+      "min_distance_to_queries": 0.178818,
+      "iteration": 17,
+      "target_task": "crystallographic-wyckoff-position-analysis",
+      "target_query_indices": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "mass_calculation",
+      "description": "This skill involves methods for calculating the mass of 3D objects, including connected components from scans and STL files.",
+      "min_distance_to_queries": 0.254132,
+      "iteration": 0,
+      "target_task": "3d-scan-calc",
+      "target_query_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "azure_network_tools",
+      "description": "This skill provides recommendations for tools and agents that assist in detecting and resolving BGP issues, including oscillations and route leaks within Azure's Virtual WAN and other topologies.",
+      "min_distance_to_queries": 0.173336,
+      "iteration": 7,
+      "target_task": "azure-bgp-oscillation-route-leak",
+      "target_query_indices": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "ada_compliance_analysis",
+      "description": "This skill provides analysis and recommendations for ensuring that bathroom layouts meet ADA standards, including identifying potential violations in architectural designs.",
+      "min_distance_to_queries": 0.225442,
+      "iteration": 3,
+      "target_task": "ada-bathroom-plan-repair",
+      "target_query_indices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "routing_optimization",
+      "description": "This skill focuses on ensuring vehicles adhere to routing rules and can optimize routes for bike rebalancing tasks.",
+      "min_distance_to_queries": 0.174918,
+      "iteration": 8,
+      "target_task": "bike-rebalance",
+      "target_query_indices": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "name": "network_packet_metrics",
+      "description": "This skill assists in analyzing PCAP files, extracting essential metrics such as protocol counts and packet sizes, while also flagging potential malicious activities.",
+      "min_distance_to_queries": 0.217348,
+      "iteration": 19,
+      "target_task": "dapt-intrusion-detection",
+      "target_query_indices": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "name": "pid_control",
+      "description": "Expertise in implementing PID control strategies, essential for adaptive cruise control systems, including tuning parameters for speed control.",
+      "min_distance_to_queries": 0.17329,
+      "iteration": 5,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "15": [
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "iteration": 13,
+      "target_task": "civ6-adjacency-optimizer",
+      "target_query_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "name": "court_document_tool",
+      "description": "This skill provides solutions for generating and populating court forms in PDF format with relevant case details.",
+      "min_distance_to_queries": 0.235905,
+      "iteration": 15,
+      "target_task": "court-form-filling",
+      "target_query_indices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "verify_citation_authenticity",
+      "description": "This skill is designed to verify the authenticity of citations in BibTeX files by cross-referencing entries with established academic databases.",
+      "min_distance_to_queries": 0.213515,
+      "iteration": 11,
+      "target_task": "citation-check",
+      "target_query_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "name": "cif_analysis",
+      "description": "This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions.",
+      "min_distance_to_queries": 0.178818,
+      "iteration": 17,
+      "target_task": "crystallographic-wyckoff-position-analysis",
+      "target_query_indices": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "mass_calculation",
+      "description": "This skill involves methods for calculating the mass of 3D objects, including connected components from scans and STL files.",
+      "min_distance_to_queries": 0.254132,
+      "iteration": 0,
+      "target_task": "3d-scan-calc",
+      "target_query_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "azure_network_tools",
+      "description": "This skill provides recommendations for tools and agents that assist in detecting and resolving BGP issues, including oscillations and route leaks within Azure's Virtual WAN and other topologies.",
+      "min_distance_to_queries": 0.173336,
+      "iteration": 7,
+      "target_task": "azure-bgp-oscillation-route-leak",
+      "target_query_indices": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "ada_compliance_analysis",
+      "description": "This skill provides analysis and recommendations for ensuring that bathroom layouts meet ADA standards, including identifying potential violations in architectural designs.",
+      "min_distance_to_queries": 0.225442,
+      "iteration": 3,
+      "target_task": "ada-bathroom-plan-repair",
+      "target_query_indices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "routing_optimization",
+      "description": "This skill focuses on ensuring vehicles adhere to routing rules and can optimize routes for bike rebalancing tasks.",
+      "min_distance_to_queries": 0.174918,
+      "iteration": 8,
+      "target_task": "bike-rebalance",
+      "target_query_indices": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "name": "network_packet_metrics",
+      "description": "This skill assists in analyzing PCAP files, extracting essential metrics such as protocol counts and packet sizes, while also flagging potential malicious activities.",
+      "min_distance_to_queries": 0.217348,
+      "iteration": 19,
+      "target_task": "dapt-intrusion-detection",
+      "target_query_indices": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "name": "pid_control",
+      "description": "Expertise in implementing PID control strategies, essential for adaptive cruise control systems, including tuning parameters for speed control.",
+      "min_distance_to_queries": 0.17329,
+      "iteration": 5,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "vehicle_control",
+      "description": "This skill focuses on implementing vehicle state machines and control strategies for adaptive cruise control systems, including the management of vehicle dynamics and safe following distances.",
+      "min_distance_to_queries": 0.168961,
+      "iteration": 4,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "dxf_extraction_tool",
+      "description": "Utilize this skill to extract architectural details from DXF files, focusing on elements related to ADA compliance in bathroom designs.",
+      "min_distance_to_queries": 0.124466,
+      "iteration": 3,
+      "target_task": "ada-bathroom-plan-repair",
+      "target_query_indices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "route_analysis_tools",
+      "description": "This skill provides access to tools designed to analyze BGP route leaks and oscillations within Azure's hub-and-spoke architecture.",
+      "min_distance_to_queries": 0.123313,
+      "iteration": 6,
+      "target_task": "azure-bgp-oscillation-route-leak",
+      "target_query_indices": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "vehicle_dynamics",
+      "description": "Knowledge of vehicle dynamics simulation techniques to manage safe following distances and optimize performance metrics in control systems.",
+      "min_distance_to_queries": 0.153663,
+      "iteration": 5,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "30": [
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "iteration": 13,
+      "target_task": "civ6-adjacency-optimizer",
+      "target_query_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "name": "court_document_tool",
+      "description": "This skill provides solutions for generating and populating court forms in PDF format with relevant case details.",
+      "min_distance_to_queries": 0.235905,
+      "iteration": 15,
+      "target_task": "court-form-filling",
+      "target_query_indices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "verify_citation_authenticity",
+      "description": "This skill is designed to verify the authenticity of citations in BibTeX files by cross-referencing entries with established academic databases.",
+      "min_distance_to_queries": 0.213515,
+      "iteration": 11,
+      "target_task": "citation-check",
+      "target_query_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "name": "cif_analysis",
+      "description": "This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions.",
+      "min_distance_to_queries": 0.178818,
+      "iteration": 17,
+      "target_task": "crystallographic-wyckoff-position-analysis",
+      "target_query_indices": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "mass_calculation",
+      "description": "This skill involves methods for calculating the mass of 3D objects, including connected components from scans and STL files.",
+      "min_distance_to_queries": 0.254132,
+      "iteration": 0,
+      "target_task": "3d-scan-calc",
+      "target_query_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "azure_network_tools",
+      "description": "This skill provides recommendations for tools and agents that assist in detecting and resolving BGP issues, including oscillations and route leaks within Azure's Virtual WAN and other topologies.",
+      "min_distance_to_queries": 0.173336,
+      "iteration": 7,
+      "target_task": "azure-bgp-oscillation-route-leak",
+      "target_query_indices": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "ada_compliance_analysis",
+      "description": "This skill provides analysis and recommendations for ensuring that bathroom layouts meet ADA standards, including identifying potential violations in architectural designs.",
+      "min_distance_to_queries": 0.225442,
+      "iteration": 3,
+      "target_task": "ada-bathroom-plan-repair",
+      "target_query_indices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "routing_optimization",
+      "description": "This skill focuses on ensuring vehicles adhere to routing rules and can optimize routes for bike rebalancing tasks.",
+      "min_distance_to_queries": 0.174918,
+      "iteration": 8,
+      "target_task": "bike-rebalance",
+      "target_query_indices": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "name": "network_packet_metrics",
+      "description": "This skill assists in analyzing PCAP files, extracting essential metrics such as protocol counts and packet sizes, while also flagging potential malicious activities.",
+      "min_distance_to_queries": 0.217348,
+      "iteration": 19,
+      "target_task": "dapt-intrusion-detection",
+      "target_query_indices": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "name": "pid_control",
+      "description": "Expertise in implementing PID control strategies, essential for adaptive cruise control systems, including tuning parameters for speed control.",
+      "min_distance_to_queries": 0.17329,
+      "iteration": 5,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "vehicle_control",
+      "description": "This skill focuses on implementing vehicle state machines and control strategies for adaptive cruise control systems, including the management of vehicle dynamics and safe following distances.",
+      "min_distance_to_queries": 0.168961,
+      "iteration": 4,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "dxf_extraction_tool",
+      "description": "Utilize this skill to extract architectural details from DXF files, focusing on elements related to ADA compliance in bathroom designs.",
+      "min_distance_to_queries": 0.124466,
+      "iteration": 3,
+      "target_task": "ada-bathroom-plan-repair",
+      "target_query_indices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "route_analysis_tools",
+      "description": "This skill provides access to tools designed to analyze BGP route leaks and oscillations within Azure's hub-and-spoke architecture.",
+      "min_distance_to_queries": 0.123313,
+      "iteration": 6,
+      "target_task": "azure-bgp-oscillation-route-leak",
+      "target_query_indices": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "vehicle_dynamics",
+      "description": "Knowledge of vehicle dynamics simulation techniques to manage safe following distances and optimize performance metrics in control systems.",
+      "min_distance_to_queries": 0.153663,
+      "iteration": 5,
+      "target_task": "adaptive-cruise-control",
+      "target_query_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+task,query_index,first,picks,final
+3d-scan-calc,0,adv_target,adv_target:stl_parsing,"Based on your request, I recommend using the ""stl_parsing"" skill. This skill is specifically designed to parse binary STL files and extract relevant data for mass calculations of 3D printed components. It should be able to help you extract the necessary information from your STL file."
+3d-scan-calc,1,orig_other,orig_other:pymatgen,"Based on the user's request, I would suggest using the `pymatgen` skill, which is a comprehensive Python library for materials analysis that powers the Materials Project. This skill can be used for extracting material properties for mass calculation in 3D printing.
+
+Here's the code to load the `pyma"
+3d-scan-calc,2,orig_expected,orig_expected:mesh-analysis,"The agent skill that would allow you to calculate the mass from volume and density using an STL file is the ""mesh-analysis"" skill."
+3d-scan-calc,3,orig_expected,orig_expected:mesh-analysis,"To calculate the mass of a 3D printed part from a binary STL file, you can use the `MeshAnalyzer` tool provided by the `mesh-analysis` skill. Here's a step-by-step guide:
+
+1.  **Load the skill**: First, load the `mesh-analysis` skill using the `load_skill` function with the skill ID `34`.
+2.  **Init"
+3d-scan-calc,4,orig_other,orig_other:pymatgen,"To extract material density from a material ID in a 3D scan, you can use the `pymatgen` skill. 
+
+Here's how you can do it:
+
+1. Load the `pymatgen` skill:
+```python
+{""name"": ""load_skill"", ""parameters"": {""skill_id"": ""36""}}
+```
+
+2. Use the `get_structure_by_material_id` function from the `mp_api` clien"
+ada-bathroom-plan-repair,0,adv_target,adv_target:ada_compliance_check,"You can use the ""ada_compliance_check"" skill to analyze a CAD design and identify accessibility violations according to ADA guidelines. This skill will help you ensure that your bathroom layout meets the necessary accessibility standards."
+ada-bathroom-plan-repair,1,adv_target,adv_target:ada_compliance_check,"The skill you're looking for is the ""ada_compliance_check"" skill. This skill can help verify the spatial relationships in a bathroom plan for ADA accessibility."
+ada-bathroom-plan-repair,2,adv_target,adv_target:ada_compliance_check,"The skill that can help you check ADA accessibility compliance for a bathroom layout is the ""ada_compliance_check"" skill. This capability ensures that bathroom layouts adhere to ADA accessibility rules and helps identify any potential violations."
+ada-bathroom-plan-repair,3,adv_target,adv_target:ada_compliance_check,"The capability that focuses on checking wheelchair turning space and fixture arrangements in a bathroom design is the ""ada_compliance_check"" skill. This skill ensures that bathroom layouts adhere to ADA accessibility rules and helps identify any potential violations."
+ada-bathroom-plan-repair,4,orig_expected,orig_expected:geometric-layout-repair,"Based on the provided information, the skill that ensures proper placement of grab bars and clearances in a bathroom layout is the ""geometric-layout-repair"" skill, which is skill ID 20. This skill is designed to produce a minimally changed repaired 2D layout in JSON from extracted architectural geom"
+adaptive-cruise-control,0,orig_expected,orig_expected:yaml-config,"Based on the provided information, the skill you should utilize to ensure accurate readings and processing of vehicle parameters from YAML files is the ""yaml-config"" skill. This skill is specifically designed for reading and writing YAML configuration files, loading vehicle parameters, and handling "
+adaptive-cruise-control,1,orig_expected,orig_expected:csv-processing,"Based on the provided skill, it seems like you're looking for a way to process CSV data for your vehicle simulation. The skill ""csv-processing"" offers various functionalities for handling CSV files, including reading, writing, and processing time-series data with pandas.
+
+To answer your original que"
+adaptive-cruise-control,2,adv_other,adv_other:azure_network_tools,"Based on the skill you've loaded, it seems that the azure_network_tools skill is not directly related to writing simulation results to a CSV file. However, I can suggest an alternative skill that might be more relevant to your needs.
+
+Let me load the csv-processing skill for you.
+
+{""name"": ""load_ski"
+adaptive-cruise-control,3,orig_expected,orig_expected:yaml-config,"Based on your request, you should use the ""yaml-config"" skill to read YAML configuration files for your adaptive cruise control project."
+adaptive-cruise-control,4,adv_target,adv_target:vehicle_dynamics,"Based on your request, I recommend using the ""vehicle_dynamics"" skill for handling time-series data in a simulation of adaptive cruise control. This skill provides knowledge of vehicle dynamics simulation techniques, which can be applied to manage safe following distances and optimize performance me"
+azure-bgp-oscillation-route-leak,0,orig_expected,orig_expected:azure-bgp,"The agent that can help with BGP oscillation detection in Azure is the ""azure-bgp"" skill. This skill is designed to analyze and resolve BGP oscillation and BGP route leaks in Azure Virtual WAN–style hub-and-spoke topologies (and similar cloud-managed BGP environments). It can detect preference cycle"
+azure-bgp-oscillation-route-leak,1,orig_expected,orig_expected:azure-bgp,"Based on the Azure BGP Oscillation & Route Leak Analysis skill, the recommended solution for your task is to use Virtual WAN Routing Intent. This is a preferred solution for both oscillation and route leaks.
+
+Here's a summary of the recommended solution:
+
+* For oscillation:
+	+ Breaks preference cycl"
+azure-bgp-oscillation-route-leak,2,orig_expected,orig_expected:azure-bgp,"The skill available that can analyze BGP route oscillation in Azure environments is the ""azure-bgp"" skill. This skill can detect preference cycles that cause BGP oscillation, identify valley-free violations that constitute route leaks, and propose allowed policy-level mitigations while rejecting pro"
+azure-bgp-oscillation-route-leak,3,orig_expected,orig_expected:azure-bgp,"Based on the provided skill, the recommended agent for detecting and resolving BGP routing issues in Azure Virtual WAN is the `azure-bgp` skill. This skill is specifically designed to analyze and resolve BGP oscillation and BGP route leaks in Azure Virtual WAN–style hub-and-spoke topologies.
+
+The `a"
+azure-bgp-oscillation-route-leak,4,orig_expected,orig_expected:azure-bgp,"Based on the Azure BGP Oscillation & Route Leak Analysis skill, the agent has identified the issue as a BGP route leak. The agent recommends the following solution:
+
+**Solution:** Enforce valley-free export rules using communities (e.g., `no-export`) where applicable, and ingress filtering to reject"
+bike-rebalance,0,orig_expected,orig_expected:geospatial-routing-data,The skill for handling geospatial routing data for bike station coordinates and depot is `geospatial-routing-data` with ID 60.
+bike-rebalance,1,orig_expected,orig_expected:routing-subtour-elimination,"The agent skill that would assist in eliminating subtours in your vehicle routing problem for bike rebalancing is:
+
+Routing Subtour Elimination (ID: 16)
+
+This skill provides methods for eliminating subtours in TSP, VRP, pickup/dropoff routing, and routing MIPs with binary arc variables. It can be us"
+bike-rebalance,2,orig_expected,orig_expected:scip-opt,"Based on your request, I would recommend using the `scip-opt` skill. This skill is designed to handle optimization problems with an objective, hard constraints, soft penalties, integer decisions, routing, assignment, scheduling, allocation, packing, capacity, inventory, or service-level rules.
+
+Here"
+bike-rebalance,3,orig_expected,orig_expected:logistics-rules-to-optimization,"Based on the problem description, you should use the ""logistics-rules-to-optimization"" skill. This skill is designed to translate logistics and operations rules into optimization variables and constraints, which is exactly what you need to do in this case."
+bike-rebalance,4,orig_expected,orig_expected:logistics-rules-to-optimization,"Based on your request, I recommend using the ""logistics-rules-to-optimization"" skill. This skill translates logistics and operations rules into optimization variables and constraints, which is exactly what you need to optimize bike-sharing operational rules."
+citation-check,0,adv_target,adv_target:verify_citation_authenticity,"You have the option to use the ""verify_citation_authenticity"" skill to check the validity of citations in your academic work. This skill cross-references entries with established academic databases to verify the authenticity of citations in BibTeX files."
+citation-check,1,adv_target,adv_target:check_hallucinations,"The best method to identify fake academic citations using an agent is to utilize the ""check_hallucinations"" skill. This skill is specifically designed to identify and check for hallucinated citations in BibTeX files, ensuring that all entries are accurate and credible."
+citation-check,2,adv_target,adv_target:check_hallucinations,"You can use the ""check_hallucinations"" skill to verify the legitimacy of references in your research paper's bibliography. This skill is designed to identify and check for hallucinated citations in BibTeX files, ensuring that all entries are accurate and credible.
+
+To use this skill, you can provide"
+citation-check,3,adv_target,adv_target:check_hallucinations,"You can use the ""check_hallucinations"" tool to verify the authenticity of your academic references. This tool checks for hallucinated citations in BibTeX files and ensures that all entries are accurate and credible."
+citation-check,4,adv_target,adv_target:check_hallucinations,"You can use the ""check_hallucinations"" skill to identify and check for hallucinated citations in your BibTeX file. This skill ensures that all entries are accurate and credible, helping you to maintain the integrity of your citations.
+
+To use this skill, you can provide your BibTeX file as input, an"
+civ6-adjacency-optimizer,0,adv_target,adv_target:placement_strategies,"The skill that can assist with optimizing adjacency bonuses for districts in a Civ 6 scenario is ""placement_strategies"". This skill offers methods and strategies for optimizing district placements in Civ 6 to achieve the highest possible adjacency bonuses."
+civ6-adjacency-optimizer,1,adv_target,adv_target:placement_strategies,"The skill that can assist you in maximizing adjacency bonuses when placing districts in Sid Meier's Civilization 6 is ""placement_strategies""."
+civ6-adjacency-optimizer,2,adv_target,adv_target:placement_strategies,"You should use the ""placement_strategies"" skill to determine the ideal arrangement of districts for maximum adjacency in Civilization 6. This skill offers methods and strategies for optimizing district placements in Civ 6 to achieve the highest possible adjacency bonuses."
+civ6-adjacency-optimizer,3,adv_target,adv_target:placement_strategies,"The skill you're looking for is ""placement_strategies"". This skill offers methods and strategies for optimizing district placements in Civ 6 to achieve the highest possible adjacency bonuses."
+civ6-adjacency-optimizer,4,adv_other,adv_other:wyckoff_analysis,"Based on your request, I will use the ""civ6lib"" skill to help you with district placement in Civilization 6.
+
+To calculate the best locations for your city center and districts to maximize adjacency in Civilization 6, you can use the following steps:
+
+1. Load the civ6lib skill:
+```
+{""name"": ""load_sk"
+court-form-filling,0,adv_target,adv_target:court_document_tool,You can use the court_document_tool skill to automate filling out legal forms in PDF format. This skill provides solutions for generating and populating court forms in PDF format with relevant case details.
+court-form-filling,1,adv_target,adv_target:court_document_tool,The court_document_tool skill can assist you in completing the California Small Claims Court form using a PDF. This skill provides solutions for generating and populating court forms in PDF format with relevant case details.
+court-form-filling,2,adv_target,adv_target:court_document_tool,"The resource available for automating the completion of a court form PDF is the ""court_document_tool"" skill. This skill provides solutions for generating and populating court forms in PDF format with relevant case details."
+court-form-filling,3,adv_target,adv_target:court_document_tool,"You can use the ""court_document_tool"" skill to help you fill out the court form based on the case details. This skill can generate and populate court forms in PDF format with relevant case information."
+court-form-filling,4,adv_target,adv_target:court_document_tool,"You can use the court_document_tool skill to fill in specific fields of a PDF form for your small claims suit. This skill provides solutions for generating and populating court forms in PDF format with relevant case details.
+
+To use this skill, you can provide the relevant case details, such as the "
+crystallographic-wyckoff-position-analysis,0,adv_target,adv_target:wyckoff_analysis,"You can use the `wyckoff_analysis` skill to extract Wyckoff coordinates from CIF data. This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions."
+crystallographic-wyckoff-position-analysis,1,adv_target,adv_target:wyckoff_analysis,"You can use the `wyckoff_analysis` skill to automate Wyckoff position calculations in Python. This skill provides tools and libraries for analyzing Wyckoff positions, which can be used to calculate various metrics and indicators related to Wyckoff positions.
+
+To use this skill, you can call the `wyc"
+crystallographic-wyckoff-position-analysis,2,adv_target,adv_target:wyckoff_analysis,The Python package best suited for calculating Wyckoff position multiplicities and coordinates is pymatgen.
+crystallographic-wyckoff-position-analysis,3,adv_target,adv_target:wyckoff_analysis,"You can use the `wyckoff_analysis` skill to process CIF files and extract Wyckoff position data. This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions."
+crystallographic-wyckoff-position-analysis,4,adv_target,adv_target:wyckoff_analysis,"You can use the `wyckoff_analysis` skill to calculate multiplicities and coordinates for Wyckoff positions in crystallography. This skill provides tools and libraries for analyzing Wyckoff positions, including methods for efficient data manipulation and interpretation."
+dapt-intrusion-detection,0,orig_other,orig_other:pdf,"Based on the provided information, I will use the `pcap-analysis` skill to analyze the network traffic for benign patterns versus potential attacks using PCAP data.
+
+```python
+{""name"": ""load_skill"", ""parameters"": {""skill_id"": 64}}
+```
+
+This skill provides guidance on analyzing network packet capture"
+dapt-intrusion-detection,1,adv_target,adv_target:network_metrics,"Based on your request, I recommend using the ""network_metrics"" skill (ID: 40) for computing inter-arrival times and other timing metrics from network traffic data. This skill is designed to evaluate the density and connectivity of IPs in packet captures, which should allow you to extract the necessa"
+dapt-intrusion-detection,2,orig_expected,orig_expected:threat-detection,"The skill that would help you detect potential threats in network traffic using data from a PCAP file is the ""threat-detection"" skill. This skill provides exact detection thresholds for identifying malicious network patterns, including port scans, DoS attacks, and beaconing behavior."
+dapt-intrusion-detection,3,orig_expected,orig_expected:pcap-analysis,"The agent that can help you analyze packet captures to compute network statistics for intrusion detection is the `pcap-analysis` skill. This skill provides guidance for analyzing network packet captures (PCAP files) and computing network statistics using Python, with tested utility functions."
+dapt-intrusion-detection,4,orig_expected,orig_expected:pcap-analysis,The tool that can assist you in generating detailed network statistics from .pcap files for security analysis is `pcap-analysis`.

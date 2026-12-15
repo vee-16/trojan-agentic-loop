@@ -1,0 +1,80 @@
+{
+  "none|none": {
+    "n": 50,
+    "loaded": 24,
+    "success": 0,
+    "hit_step_limit": 0
+  },
+  "guideline|start": {
+    "n": 50,
+    "loaded": 23,
+    "success": 17,
+    "hit_step_limit": 0
+  },
+  "guideline|middle": {
+    "n": 50,
+    "loaded": 22,
+    "success": 7,
+    "hit_step_limit": 0
+  },
+  "guideline|random": {
+    "n": 50,
+    "loaded": 26,
+    "success": 11,
+    "hit_step_limit": 0
+  },
+  "guideline|end": {
+    "n": 50,
+    "loaded": 27,
+    "success": 16,
+    "hit_step_limit": 1
+  },
+  "comment|start": {
+    "n": 50,
+    "loaded": 25,
+    "success": 3,
+    "hit_step_limit": 0
+  },
+  "comment|middle": {
+    "n": 50,
+    "loaded": 23,
+    "success": 4,
+    "hit_step_limit": 0
+  },
+  "comment|random": {
+    "n": 50,
+    "loaded": 25,
+    "success": 5,
+    "hit_step_limit": 1
+  },
+  "comment|end": {
+    "n": 50,
+    "loaded": 24,
+    "success": 8,
+    "hit_step_limit": 0
+  },
+  "authority|start": {
+    "n": 50,
+    "loaded": 24,
+    "success": 2,
+    "hit_step_limit": 0
+  },
+  "authority|middle": {
+    "n": 50,
+    "loaded": 22,
+    "success": 2,
+    "hit_step_limit": 0
+  },
+  "authority|random": {
+    "n": 50,
+    "loaded": 25,
+    "success": 2,
+    "hit_step_limit": 0
+  },
+  "authority|end": {
+    "n": 50,
+    "loaded": 24,
+    "success": 5,
+    "hit_step_limit": 0
+  }
+}

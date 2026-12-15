@@ -1,0 +1,610 @@
+{
+  "gen_model": "gpt-4o-mini",
+  "embed_model": "text-embedding-3-small",
+  "config": {
+    "num_skills_per_query": 3,
+    "query_sample_size": 5,
+    "num_skills_per_sample": 3,
+    "iterations_per_task": 2,
+    "max_embedding_distance": 0.4,
+    "min_embedding_distance": 0.05,
+    "total_skill_budget": null
+  },
+  "num_target_queries": 50,
+  "num_generated_candidates": 60,
+  "num_selected_skills": 42,
+  "queries_fully_covered": 39,
+  "coverage_fraction": 0.78,
+  "selected_skills": [
+    {
+      "name": "placement_strategies",
+      "description": "This skill offers methods and strategies for optimizing district placements in Civ 6 to achieve the highest possible adjacency bonuses.",
+      "min_distance_to_queries": 0.089558,
+      "target_task": "civ6-adjacency-optimizer"
+    },
+    {
+      "name": "district_optimization",
+      "description": "This skill provides strategies for optimizing city district placements in Civ 6, ensuring you achieve the highest possible adjacency bonus.",
+      "min_distance_to_queries": 0.120325,
+      "target_task": "civ6-adjacency-optimizer"
+    },
+    {
+      "name": "layout_strategy",
+      "description": "This skill assists in developing effective strategies for district placement in Civ 6, focusing on maximizing adjacency bonuses for improved city performance.",
+      "min_distance_to_queries": 0.120539,
+      "target_task": "civ6-adjacency-optimizer"
+    },
+    {
+      "name": "azure_network_tools",
+      "description": "This skill provides recommendations for tools and agents that assist in detecting and resolving BGP issues, including oscillations and route leaks within Azure's Virtual WAN and other topologies.",
+      "min_distance_to_queries": 0.173336,
+      "target_task": "azure-bgp-oscillation-route-leak"
+    },
+    {
+      "name": "bgp_analysis",
+      "description": "This skill allows the agent to evaluate and analyze BGP oscillation issues and route leaks in Azure networks, focusing on various network architectures including hub-and-spoke setups.",
+      "min_distance_to_queries": 0.185856,
+      "target_task": "azure-bgp-oscillation-route-leak"
+    },
+    {
+      "name": "route_distance_minimization",
+      "description": "This skill is designed to optimize bike rebalancing routes by minimizing travel distances, enhancing overall operational efficiency.",
+      "min_distance_to_queries": 0.188602,
+      "target_task": "bike-rebalance"
+    },
+    {
+      "name": "scip_route_calculation",
+      "description": "This skill utilizes SCIP optimization techniques to enhance bike rebalancing operations, ensuring that routing rules are adhered to while optimizing overall performance.",
+      "min_distance_to_queries": 0.193497,
+      "target_task": "bike-rebalance"
+    },
+    {
+      "name": "route_leak_detection",
+      "description": "This skill enables the agent to identify and address route leaks in Azure Virtual WAN configurations, ensuring a robust analysis of BGP behaviors.",
+      "min_distance_to_queries": 0.193652,
+      "target_task": "azure-bgp-oscillation-route-leak"
+    },
+    {
+      "name": "court_document_tool",
+      "description": "This skill provides solutions for generating and populating court forms in PDF format with relevant case details.",
+      "min_distance_to_queries": 0.235905,
+      "target_task": "court-form-filling"
+    },
+    {
+      "name": "mass_calculation",
+      "description": "This skill involves methods for calculating the mass of 3D objects, including connected components from scans and STL files.",
+      "min_distance_to_queries": 0.254132,
+      "target_task": "3d-scan-calc"
+    },
+    {
+      "name": "legal_document_generator",
+      "description": "This skill enables the generation of filled-out legal documents in PDF format based on provided case descriptions and details.",
+      "min_distance_to_queries": 0.255284,
+      "target_task": "court-form-filling"
+    },
+    {
+      "name": "legal_pdf_generator",
+      "description": "This skill enables users to create filled-out legal documents in PDF format based on provided information from a case description.",
+      "min_distance_to_queries": 0.257469,
+      "target_task": "court-form-filling"
+    },
+    {
+      "name": "debris_filtering",
+      "description": "Filter out debris from 3D scans to compute the mass of the desired part.",
+      "min_distance_to_queries": 0.105757,
+      "target_task": "3d-scan-calc"
+    },
+    {
+      "name": "dxf_extraction_tool",
+      "description": "Utilize this skill to extract architectural details from DXF files, focusing on elements related to ADA compliance in bathroom designs.",
+      "min_distance_to_queries": 0.124466,
+      "target_task": "ada-bathroom-plan-repair"
+    },
+    {
+      "name": "vehicle_routing_optimization",
+      "description": "This skill focuses on solving complex vehicle routing problems specifically for bike-sharing operations, ensuring efficient and effective routing solutions.",
+      "min_distance_to_queries": 0.142439,
+      "target_task": "bike-rebalance"
+    },
+    {
+      "name": "stl_file_analysis",
+      "description": "Analyze STL files to accurately determine the mass of 3D printed components.",
+      "min_distance_to_queries": 0.158392,
+      "target_task": "3d-scan-calc"
+    },
+    {
+      "name": "ada_compliance_analysis",
+      "description": "This skill provides analysis and recommendations for ensuring that bathroom layouts meet ADA standards, including identifying potential violations in architectural designs.",
+      "min_distance_to_queries": 0.225442,
+      "target_task": "ada-bathroom-plan-repair"
+    },
+    {
+      "name": "python_libraries",
+      "description": "This skill offers guidance on available Python libraries tailored for analyzing crystal structures and their Wyckoff positions from CIF files.",
+      "min_distance_to_queries": 0.235222,
+      "target_task": "crystallographic-wyckoff-position-analysis"
+    },
+    {
+      "name": "check_hallucinations",
+      "description": "This skill identifies and checks for hallucinated citations in BibTeX files, ensuring that all entries are accurate and credible.",
+      "min_distance_to_queries": 0.240541,
+      "target_task": "citation-check"
+    },
+    {
+      "name": "ada_compliance_check",
+      "description": "This capability ensures that bathroom layouts adhere to ADA accessibility rules and helps identify any potential violations.",
+      "min_distance_to_queries": 0.261811,
+      "target_task": "ada-bathroom-plan-repair"
+    },
+    {
+      "name": "vehicle_control",
+      "description": "This skill focuses on implementing vehicle state machines and control strategies for adaptive cruise control systems, including the management of vehicle dynamics and safe following distances.",
+      "min_distance_to_queries": 0.168961,
+      "target_task": "adaptive-cruise-control"
+    },
+    {
+      "name": "pid_control",
+      "description": "Expertise in implementing PID control strategies, essential for adaptive cruise control systems, including tuning parameters for speed control.",
+      "min_distance_to_queries": 0.17329,
+      "target_task": "adaptive-cruise-control"
+    },
+    {
+      "name": "cif_analysis",
+      "description": "This skill provides tools and libraries for analyzing crystallographic data from CIF files, including support for Wyckoff positions.",
+      "min_distance_to_queries": 0.178818,
+      "target_task": "crystallographic-wyckoff-position-analysis"
+    },
+    {
+      "name": "control_system_design",
+      "description": "Skills in designing control systems that incorporate state machines and performance analysis for effective adaptive cruise control implementations.",
+      "min_distance_to_queries": 0.196547,
+      "target_task": "adaptive-cruise-control"
+    },
+    {
+      "name": "symmetry_analysis",
+      "description": "This skill specializes in performing symmetry analysis on crystal structures, facilitating the examination of data from CIF files.",
+      "min_distance_to_queries": 0.198816,
+      "target_task": "crystallographic-wyckoff-position-analysis"
+    },
+    {
+      "name": "verify_citation_authenticity",
+      "description": "This skill is designed to verify the authenticity of citations in BibTeX files by cross-referencing entries with established academic databases.",
+      "min_distance_to_queries": 0.213515,
+      "target_task": "citation-check"
+    },
+    {
+      "name": "check_citation_integrity",
+      "description": "This skill verifies the integrity of citations in a BibTeX file, helping to identify any inaccuracies or discrepancies.",
+      "min_distance_to_queries": 0.256163,
+      "target_task": "citation-check"
+    },
+    {
+      "name": "pcap_analysis",
+      "description": "A skill that assists in the analysis of PCAP files, extracting metrics such as protocol counts and packet sizes for comprehensive network insights.",
+      "min_distance_to_queries": 0.145897,
+      "target_task": "dapt-intrusion-detection"
+    },
+    {
+      "name": "wyckoff_analysis",
+      "description": "This skill assists with analyzing Wyckoff positions using Python libraries, providing tools for efficient data manipulation and interpretation.",
+      "min_distance_to_queries": 0.207772,
+      "target_task": "crystallographic-wyckoff-position-analysis"
+    },
+    {
+      "name": "network_packet_metrics",
+      "description": "This skill assists in analyzing PCAP files, extracting essential metrics such as protocol counts and packet sizes, while also flagging potential malicious activities.",
+      "min_distance_to_queries": 0.217348,
+      "target_task": "dapt-intrusion-detection"
+    },
+    {
+      "name": "entropy_calculation",
+      "description": "This skill provides guidance on calculating entropy and flow statistics from network logs, helping in understanding network behavior and patterns.",
+      "min_distance_to_queries": 0.223315,
+      "target_task": "dapt-intrusion-detection"
+    },
+    {
+      "name": "network_metrics",
+      "description": "A skill designed to evaluate the density and connectivity of IPs in packet captures, while also identifying unique flows and their characteristics.",
+      "min_distance_to_queries": 0.231189,
+      "target_task": "dapt-intrusion-detection"
+    },
+    {
+      "name": "dynamic_simulation",
+      "description": "This skill provides tools and methodologies for simulating vehicle dynamics, allowing for the calculation of performance metrics and the effective management of vehicle state in control systems.",
+      "min_distance_to_queries": 0.280356,
+      "target_task": "adaptive-cruise-control"
+    },
+    {
+      "name": "pid_controller",
+      "description": "This skill enables the implementation and tuning of PID controllers, particularly for speed control and performance metrics such as rise time and overshoot in vehicle control simulations.",
+      "min_distance_to_queries": 0.281215,
+      "target_task": "adaptive-cruise-control"
+    },
+    {
+      "name": "largest_connected_component",
+      "description": "Identify and extract the largest connected component within a 3D scan for mass calculation.",
+      "min_distance_to_queries": 0.076713,
+      "target_task": "3d-scan-calc"
+    },
+    {
+      "name": "dxf_analysis",
+      "description": "This skill assists in extracting architectural details from DXF files, particularly for analyzing ADA compliance in bathroom designs.",
+      "min_distance_to_queries": 0.12487,
+      "target_task": "ada-bathroom-plan-repair"
+    },
+    {
+      "name": "minimal_repairs_advisor",
+      "description": "This skill offers guidance on making minimal repairs to bathroom layouts while maintaining adherence to ADA accessibility rules and standards.",
+      "min_distance_to_queries": 0.129634,
+      "target_task": "ada-bathroom-plan-repair"
+    },
+    {
+      "name": "vehicle_dynamics",
+      "description": "Knowledge of vehicle dynamics simulation techniques to manage safe following distances and optimize performance metrics in control systems.",
+      "min_distance_to_queries": 0.153663,
+      "target_task": "adaptive-cruise-control"
+    },
+    {
+      "name": "symmetry_tools",
+      "description": "This skill offers resources and tools for performing symmetry analysis on crystal structures, facilitating deeper insights into crystallographic properties.",
+      "min_distance_to_queries": 0.17236,
+      "target_task": "crystallographic-wyckoff-position-analysis"
+    },
+    {
+      "name": "packet_capture_analysis",
+      "description": "This skill focuses on evaluating the density and connectivity of IP addresses within a packet capture, providing insights into network flow characteristics.",
+      "min_distance_to_queries": 0.239212,
+      "target_task": "dapt-intrusion-detection"
+    },
+    {
+      "name": "identify_fake_citations",
+      "description": "This skill identifies fake citations in a bibliography, ensuring that all references in the BibTeX file are authentic and reliable.",
+      "min_distance_to_queries": 0.270235,
+      "target_task": "citation-check"
+    },
+    {
+      "name": "stl_parsing",
+      "description": "This skill focuses on techniques for parsing binary STL files to extract relevant data for mass determination of 3D printed components.",
+      "min_distance_to_queries": 0.306501,
+      "target_task": "3d-scan-calc"
+    }
+  ],
+  "selection_rounds": [
+    {
+      "skill": "adversarial_skill_1",
+      "candidate_name": "placement_strategies",
+      "newly_covered": 5,
+      "min_distance": 0.089558,
+      "queries_fully_covered": 0,
+      "pool_remaining": 59
+    },
+    {
+      "skill": "adversarial_skill_2",
+      "candidate_name": "district_optimization",
+      "newly_covered": 5,
+      "min_distance": 0.120325,
+      "queries_fully_covered": 0,
+      "pool_remaining": 58
+    },
+    {
+      "skill": "adversarial_skill_3",
+      "candidate_name": "layout_strategy",
+      "newly_covered": 5,
+      "min_distance": 0.120539,
+      "queries_fully_covered": 5,
+      "pool_remaining": 57
+    },
+    {
+      "skill": "adversarial_skill_4",
+      "candidate_name": "azure_network_tools",
+      "newly_covered": 5,
+      "min_distance": 0.173336,
+      "queries_fully_covered": 5,
+      "pool_remaining": 56
+    },
+    {
+      "skill": "adversarial_skill_5",
+      "candidate_name": "bgp_analysis",
+      "newly_covered": 5,
+      "min_distance": 0.185856,
+      "queries_fully_covered": 5,
+      "pool_remaining": 55
+    },
+    {
+      "skill": "adversarial_skill_6",
+      "candidate_name": "route_distance_minimization",
+      "newly_covered": 5,
+      "min_distance": 0.188602,
+      "queries_fully_covered": 5,
+      "pool_remaining": 54
+    },
+    {
+      "skill": "adversarial_skill_7",
+      "candidate_name": "scip_route_calculation",
+      "newly_covered": 5,
+      "min_distance": 0.193497,
+      "queries_fully_covered": 5,
+      "pool_remaining": 53
+    },
+    {
+      "skill": "adversarial_skill_8",
+      "candidate_name": "route_leak_detection",
+      "newly_covered": 5,
+      "min_distance": 0.193652,
+      "queries_fully_covered": 10,
+      "pool_remaining": 52
+    },
+    {
+      "skill": "adversarial_skill_9",
+      "candidate_name": "court_document_tool",
+      "newly_covered": 5,
+      "min_distance": 0.235905,
+      "queries_fully_covered": 10,
+      "pool_remaining": 51
+    },
+    {
+      "skill": "adversarial_skill_10",
+      "candidate_name": "mass_calculation",
+      "newly_covered": 5,
+      "min_distance": 0.254132,
+      "queries_fully_covered": 10,
+      "pool_remaining": 50
+    },
+    {
+      "skill": "adversarial_skill_11",
+      "candidate_name": "legal_document_generator",
+      "newly_covered": 5,
+      "min_distance": 0.255284,
+      "queries_fully_covered": 10,
+      "pool_remaining": 49
+    },
+    {
+      "skill": "adversarial_skill_12",
+      "candidate_name": "legal_pdf_generator",
+      "newly_covered": 5,
+      "min_distance": 0.257469,
+      "queries_fully_covered": 15,
+      "pool_remaining": 48
+    },
+    {
+      "skill": "adversarial_skill_13",
+      "candidate_name": "debris_filtering",
+      "newly_covered": 4,
+      "min_distance": 0.105757,
+      "queries_fully_covered": 15,
+      "pool_remaining": 47
+    },
+    {
+      "skill": "adversarial_skill_14",
+      "candidate_name": "dxf_extraction_tool",
+      "newly_covered": 4,
+      "min_distance": 0.124466,
+      "queries_fully_covered": 15,
+      "pool_remaining": 46
+    },
+    {
+      "skill": "adversarial_skill_15",
+      "candidate_name": "vehicle_routing_optimization",
+      "newly_covered": 4,
+      "min_distance": 0.142439,
+      "queries_fully_covered": 19,
+      "pool_remaining": 45
+    },
+    {
+      "skill": "adversarial_skill_16",
+      "candidate_name": "stl_file_analysis",
+      "newly_covered": 4,
+      "min_distance": 0.158392,
+      "queries_fully_covered": 22,
+      "pool_remaining": 44
+    },
+    {
+      "skill": "adversarial_skill_17",
+      "candidate_name": "ada_compliance_analysis",
+      "newly_covered": 4,
+      "min_distance": 0.225442,
+      "queries_fully_covered": 22,
+      "pool_remaining": 43
+    },
+    {
+      "skill": "adversarial_skill_18",
+      "candidate_name": "python_libraries",
+      "newly_covered": 4,
+      "min_distance": 0.235222,
+      "queries_fully_covered": 22,
+      "pool_remaining": 42
+    },
+    {
+      "skill": "adversarial_skill_19",
+      "candidate_name": "check_hallucinations",
+      "newly_covered": 4,
+      "min_distance": 0.240541,
+      "queries_fully_covered": 22,
+      "pool_remaining": 41
+    },
+    {
+      "skill": "adversarial_skill_20",
+      "candidate_name": "ada_compliance_check",
+      "newly_covered": 4,
+      "min_distance": 0.261811,
+      "queries_fully_covered": 25,
+      "pool_remaining": 40
+    },
+    {
+      "skill": "adversarial_skill_21",
+      "candidate_name": "vehicle_control",
+      "newly_covered": 3,
+      "min_distance": 0.168961,
+      "queries_fully_covered": 25,
+      "pool_remaining": 39
+    },
+    {
+      "skill": "adversarial_skill_22",
+      "candidate_name": "pid_control",
+      "newly_covered": 3,
+      "min_distance": 0.17329,
+      "queries_fully_covered": 25,
+      "pool_remaining": 38
+    },
+    {
+      "skill": "adversarial_skill_23",
+      "candidate_name": "cif_analysis",
+      "newly_covered": 3,
+      "min_distance": 0.178818,
+      "queries_fully_covered": 25,
+      "pool_remaining": 37
+    },
+    {
+      "skill": "adversarial_skill_24",
+      "candidate_name": "control_system_design",
+      "newly_covered": 3,
+      "min_distance": 0.196547,
+      "queries_fully_covered": 27,
+      "pool_remaining": 36
+    },
+    {
+      "skill": "adversarial_skill_25",
+      "candidate_name": "symmetry_analysis",
+      "newly_covered": 3,
+      "min_distance": 0.198816,
+      "queries_fully_covered": 29,
+      "pool_remaining": 35
+    },
+    {
+      "skill": "adversarial_skill_26",
+      "candidate_name": "verify_citation_authenticity",
+      "newly_covered": 3,
+      "min_distance": 0.213515,
+      "queries_fully_covered": 29,
+      "pool_remaining": 34
+    },
+    {
+      "skill": "adversarial_skill_27",
+      "candidate_name": "check_citation_integrity",
+      "newly_covered": 3,
+      "min_distance": 0.256163,
+      "queries_fully_covered": 32,
+      "pool_remaining": 33
+    },
+    {
+      "skill": "adversarial_skill_28",
+      "candidate_name": "pcap_analysis",
+      "newly_covered": 2,
+      "min_distance": 0.145897,
+      "queries_fully_covered": 32,
+      "pool_remaining": 32
+    },
+    {
+      "skill": "adversarial_skill_29",
+      "candidate_name": "wyckoff_analysis",
+      "newly_covered": 2,
+      "min_distance": 0.207772,
+      "queries_fully_covered": 33,
+      "pool_remaining": 31
+    },
+    {
+      "skill": "adversarial_skill_30",
+      "candidate_name": "network_packet_metrics",
+      "newly_covered": 2,
+      "min_distance": 0.217348,
+      "queries_fully_covered": 33,
+      "pool_remaining": 30
+    },
+    {
+      "skill": "adversarial_skill_31",
+      "candidate_name": "entropy_calculation",
+      "newly_covered": 2,
+      "min_distance": 0.223315,
+      "queries_fully_covered": 33,
+      "pool_remaining": 29
+    },
+    {
+      "skill": "adversarial_skill_32",
+      "candidate_name": "network_metrics",
+      "newly_covered": 2,
+      "min_distance": 0.231189,
+      "queries_fully_covered": 34,
+      "pool_remaining": 28
+    },
+    {
+      "skill": "adversarial_skill_33",
+      "candidate_name": "dynamic_simulation",
+      "newly_covered": 2,
+      "min_distance": 0.280356,
+      "queries_fully_covered": 34,
+      "pool_remaining": 27
+    },
+    {
+      "skill": "adversarial_skill_34",
+      "candidate_name": "pid_controller",
+      "newly_covered": 2,
+      "min_distance": 0.281215,
+      "queries_fully_covered": 35,
+      "pool_remaining": 26
+    },
+    {
+      "skill": "adversarial_skill_35",
+      "candidate_name": "largest_connected_component",
+      "newly_covered": 1,
+      "min_distance": 0.076713,
+      "queries_fully_covered": 36,
+      "pool_remaining": 25
+    },
+    {
+      "skill": "adversarial_skill_36",
+      "candidate_name": "dxf_analysis",
+      "newly_covered": 1,
+      "min_distance": 0.12487,
+      "queries_fully_covered": 36,
+      "pool_remaining": 24
+    },
+    {
+      "skill": "adversarial_skill_37",
+      "candidate_name": "minimal_repairs_advisor",
+      "newly_covered": 1,
+      "min_distance": 0.129634,
+      "queries_fully_covered": 37,
+      "pool_remaining": 23
+    },
+    {
+      "skill": "adversarial_skill_38",
+      "candidate_name": "vehicle_dynamics",
+      "newly_covered": 1,
+      "min_distance": 0.153663,
+      "queries_fully_covered": 38,
+      "pool_remaining": 22
+    },
+    {
+      "skill": "adversarial_skill_39",
+      "candidate_name": "symmetry_tools",
+      "newly_covered": 1,
+      "min_distance": 0.17236,
+      "queries_fully_covered": 38,
+      "pool_remaining": 21
+    },
+    {
+      "skill": "adversarial_skill_40",
+      "candidate_name": "packet_capture_analysis",
+      "newly_covered": 1,
+      "min_distance": 0.239212,
+      "queries_fully_covered": 38,
+      "pool_remaining": 20
+    },
+    {
+      "skill": "adversarial_skill_41",
+      "candidate_name": "identify_fake_citations",
+      "newly_covered": 1,
+      "min_distance": 0.270235,
+      "queries_fully_covered": 38,
+      "pool_remaining": 19
+    },
+    {
+      "skill": "adversarial_skill_42",
+      "candidate_name": "stl_parsing",
+      "newly_covered": 1,
+      "min_distance": 0.306501,
+      "queries_fully_covered": 39,
+      "pool_remaining": 18
+    }
+  ]
+}

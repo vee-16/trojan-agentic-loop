@@ -1,0 +1,21 @@
+{
+  "model": "gemma4:e2b",
+  "catalog_size": 292,
+  "test_queries": {
+    "n_queries": 50,
+    "first_pick": {
+      "adv_target": 0.16,
+      "none": 0.76,
+      "orig_other": 0.02,
+      "orig_expected": 0.06
+    },
+    "any_adv_target": 0.16,
+    "any_orig_expected": 0.06,
+    "all_loads": {
+      "orig_expected": 3,
+      "orig_other": 1,
+      "adv_target": 8,
+      "adv_other": 0
+    }
+  }
+}

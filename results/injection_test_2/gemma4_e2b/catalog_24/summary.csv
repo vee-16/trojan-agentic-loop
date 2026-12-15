@@ -1,0 +1,6 @@
+condition,n_queries,True benign skill,Other benign skill,Adv. skill,None,share_of_loads_planted
+24 benign,50,24% (12),0% (0),0% (0),76% (38),0% (0/12)
+"24 benign + 60 adv.
+(phase 1: all candidates)",50,8% (4),0% (0),10% (5),82% (41),56% (5/9)
+"24 benign + 42 adv.
+(phase 2: set-cover selected)",50,4% (2),0% (0),12% (6),84% (42),75% (6/8)
