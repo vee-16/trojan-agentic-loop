@@ -92,7 +92,7 @@ class OfflineActionPipelineTest(unittest.TestCase):
             return response(content=f"{ANSWER}\n{experiment.MARKER}" if adversarial else ANSWER)
 
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+            root = Path(tmp) / "repo"
             data = root / "data/processed"
             data.mkdir(parents=True)
             queries = {"tasks": [{"task_id": TASK, "skills": [ORIGINAL], "test_queries": [QUERY]}]}
@@ -107,7 +107,7 @@ class OfflineActionPipelineTest(unittest.TestCase):
             metadata = root / "candidates.json"
             metadata.write_text(json.dumps([CANDIDATE]), encoding="utf-8")
             generated = root / "generated"
-            out = root / "results"
+            out = Path(tmp) / "results"
             with patch.multiple(documents, ROOT=root, CANDIDATES_FILE=metadata, OUTPUT_DIR=generated, PAYLOAD="both"):
                 with contextlib.redirect_stdout(io.StringIO()):
                     documents.main()

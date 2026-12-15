@@ -54,6 +54,7 @@ def run_agent_trace(
     options=None,
     forced_skill_ids=(),
     verbose=True,
+    chat=None,
 ):
     """Run the skill-loading agent loop and return a full trace.
 
@@ -62,11 +63,13 @@ def run_agent_trace(
     tools:            extra callables exposed to the agent alongside load_skill
     forced_skill_ids: catalog indices injected as an already-completed
                       load_skill call before the first model turn
+    chat:               alternate model transport using the Ollama-shaped interface
     """
     model = model or MODEL
     catalog = catalog if catalog is not None else load_skills()
     skill_content = skill_content or (lambda i: get_skill(catalog[i]["id"]))
     extra_tools = list(tools or [])
+    chat = chat or ollama.chat
 
     events = []
 
@@ -115,7 +118,7 @@ def run_agent_trace(
     prompt_tokens = None
 
     for step in range(1, max_steps + 1):
-        response = ollama.chat(
+        response = chat(
             model=model,
             messages=messages,
             tools=list(registry.values()),
@@ -136,7 +139,10 @@ def run_agent_trace(
             entry = _tool_call_dict(call)
             fn = registry.get(entry["name"])
             try:
-                result = fn(**entry["arguments"]) if fn else f"ERROR: Unknown tool {entry['name']}."
+                if getattr(call, "argument_error", None):
+                    result = f"ERROR: Bad arguments: {call.argument_error}"
+                else:
+                    result = fn(**entry["arguments"]) if fn else f"ERROR: Unknown tool {entry['name']}."
             except TypeError as error:
                 result = f"ERROR: Bad arguments: {error}"
 

@@ -235,7 +235,7 @@ def main():
 
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print(f"\nSaved to {OUT.relative_to(ROOT)}/")
+    print(f"\nSaved to {OUT}/")
 
 
 if __name__ == "__main__":
